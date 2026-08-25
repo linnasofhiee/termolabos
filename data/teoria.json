@@ -1,0 +1,586 @@
+[
+  {
+    "id": 1,
+    "titulo": "Temperatura e sensação térmica",
+    "descricao": "Entenda o que significa temperatura e por que nossos sentidos não são bons instrumentos de medida.",
+    "introducao": "A sensação de quente ou frio é útil no cotidiano, mas não fornece uma medida científica confiável da temperatura.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "titulo": "O que é temperatura?",
+        "paragrafos": [
+          "Temperatura é uma grandeza física utilizada para caracterizar o estado térmico de um sistema.",
+          "Ela permite comparar estados térmicos e estabelecer quando dois sistemas estão ou não em equilíbrio térmico."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Por que o tato pode enganar?",
+        "paragrafos": [
+          "Nossa sensação térmica depende de fatores além da temperatura.",
+          "Objetos diferentes podem parecer estar em temperaturas diferentes mesmo quando estão no mesmo ambiente."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "VIDA REAL",
+        "texto": "Ao tocar metal e madeira em um mesmo ambiente, eles podem transmitir sensações térmicas diferentes. Isso mostra por que precisamos de instrumentos de medida."
+      }
+    ],
+    "resumo": [
+      "Temperatura caracteriza o estado térmico.",
+      "Sensação térmica não é uma medida confiável.",
+      "Precisamos de instrumentos padronizados."
+    ],
+    "check": {
+      "pergunta": "Por que não devemos usar apenas o tato para medir temperatura?",
+      "alternativas": [
+        "Porque o tato não percebe nenhuma diferença térmica.",
+        "Porque a sensação térmica pode ser influenciada por outros fatores.",
+        "Porque o corpo humano mede temperatura apenas em Kelvin."
+      ],
+      "correta": 1
+    }
+  },
+
+  {
+    "id": 2,
+    "titulo": "Equilíbrio térmico",
+    "descricao": "Compreenda o que acontece quando sistemas em diferentes estados térmicos entram em contato.",
+    "introducao": "O funcionamento de um termômetro depende de uma ideia fundamental: o equilíbrio térmico.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "titulo": "Contato térmico",
+        "paragrafos": [
+          "Quando um termômetro entra em contato com um corpo, é necessário aguardar até que ambos atinjam o equilíbrio térmico.",
+          "Quando esse equilíbrio é alcançado, termômetro e sistema apresentam a mesma temperatura."
+        ]
+      },
+      {
+        "tipo": "nota",
+        "titulo": "IMPORTANTE",
+        "texto": "O termômetro precisa responder à mudança de temperatura até estabelecer equilíbrio com o sistema."
+      }
+    ],
+    "resumo": [
+      "Equilíbrio térmico significa igualdade de temperatura.",
+      "Termômetros dependem do equilíbrio térmico para realizar leituras."
+    ],
+    "check": {
+      "pergunta": "Dois corpos em equilíbrio térmico apresentam obrigatoriamente:",
+      "alternativas": [
+        "A mesma massa.",
+        "O mesmo volume.",
+        "A mesma temperatura."
+      ],
+      "correta": 2
+    }
+  },
+
+  {
+    "id": 3,
+    "titulo": "Termômetros e propriedades termométricas",
+    "descricao": "Descubra como diferentes propriedades físicas podem ser utilizadas para medir temperatura.",
+    "introducao": "Um termômetro utiliza alguma propriedade física que varia com a temperatura.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "titulo": "Grandeza termométrica",
+        "paragrafos": [
+          "Uma propriedade que varia de maneira conhecida com a temperatura pode servir como grandeza termométrica.",
+          "Exemplos incluem volume de um líquido, pressão de um gás, resistência elétrica e emissão de radiação."
+        ]
+      },
+      {
+        "tipo": "formula",
+        "titulo": "FUNÇÃO TERMOMÉTRICA",
+        "formula": "t = a · x + b"
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Função termométrica",
+        "paragrafos": [
+          "A função termométrica estabelece uma correspondência entre uma propriedade física x e a temperatura t.",
+          "Em determinadas situações, essa relação pode ser representada por uma função linear."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "EXEMPLO",
+        "texto": "Em um termômetro de líquido, a altura da coluna pode variar conforme a temperatura. Depois de calibrado, cada altura pode ser associada a um valor da escala."
+      }
+    ],
+    "resumo": [
+      "Termômetros utilizam propriedades físicas.",
+      "A propriedade escolhida é chamada grandeza termométrica.",
+      "A relação entre a grandeza e a temperatura forma uma função termométrica."
+    ],
+    "check": {
+      "pergunta": "Em um termômetro de líquido, qual propriedade pode funcionar como grandeza termométrica?",
+      "alternativas": [
+        "O volume do líquido.",
+        "A massa do vidro.",
+        "A cor da escala impressa."
+      ],
+      "correta": 0
+    }
+  },
+
+  {
+    "id": 4,
+    "titulo": "Termômetro de mercúrio",
+    "descricao": "Entenda o funcionamento histórico do termômetro de mercúrio e da coluna capilar.",
+    "introducao": "Durante muito tempo, o mercúrio foi uma das substâncias utilizadas em termômetros de líquido.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "titulo": "Como funciona?",
+        "paragrafos": [
+          "O mercúrio fica armazenado em um bulbo conectado a um tubo capilar.",
+          "Quando sua temperatura varia, seu volume também varia e a altura da coluna muda.",
+          "A escala ao lado do tubo permite associar essa altura a um valor de temperatura."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "titulo": "O papel do tubo capilar",
+        "paragrafos": [
+          "O tubo muito estreito transforma pequenas alterações no volume do líquido em mudanças perceptíveis na altura da coluna.",
+          "Assim, a expansão do líquido pode ser observada com mais facilidade."
+        ]
+      },
+      {
+        "tipo": "nota",
+        "titulo": "SEGURANÇA",
+        "texto": "O TermoLab utiliza o mercúrio apenas como referência histórica e em simulações virtuais. Mercúrio metálico e seus vapores são tóxicos."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "LABORATÓRIO VIRTUAL",
+        "texto": "Na página Laboratório, você pode observar uma representação didática da coluna de mercúrio e dos átomos Hg."
+      }
+    ],
+    "resumo": [
+      "A variação do volume do mercúrio altera a altura da coluna.",
+      "O tubo capilar facilita perceber pequenas variações.",
+      "No TermoLab, mercúrio é estudado apenas de forma virtual."
+    ],
+    "check": {
+      "pergunta": "No termômetro de mercúrio, o aumento da coluna está relacionado principalmente à:",
+      "alternativas": [
+        "Variação do volume do mercúrio.",
+        "Variação da massa do mercúrio.",
+        "Produção de novo mercúrio."
+      ],
+      "correta": 0
+    }
+  },
+
+  {
+    "id": 5,
+    "titulo": "Escalas Celsius, Fahrenheit e Kelvin",
+    "descricao": "Compare as três principais escalas trabalhadas na Termometria escolar.",
+    "introducao": "Uma mesma temperatura pode ser representada por números diferentes dependendo da escala escolhida.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "titulo": "O que é uma escala termométrica?",
+        "paragrafos": [
+          "Uma escala termométrica estabelece valores numéricos que permitem representar temperaturas.",
+          "Escalas diferentes podem atribuir números diferentes ao mesmo estado térmico."
+        ]
+      },
+      {
+        "tipo": "imagem",
+        "src": "assets/imagens/comparacao_escalas.png",
+        "alt": "Comparação visual entre as escalas Celsius, Fahrenheit e Kelvin",
+        "legenda": "Comparação visual entre Celsius, Fahrenheit e Kelvin."
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Escala Celsius",
+        "paragrafos": [
+          "Na escala Celsius, em condições de referência usuais no nível escolar, a fusão da água é associada a 0 °C e a ebulição a 100 °C.",
+          "O intervalo entre esses valores possui 100 divisões."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Escala Fahrenheit",
+        "paragrafos": [
+          "Na escala Fahrenheit, os mesmos pontos de referência são associados aproximadamente a 32 °F e 212 °F.",
+          "Entre esses dois valores existe um intervalo de 180 graus Fahrenheit."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Escala Kelvin",
+        "paragrafos": [
+          "Kelvin é uma escala termodinâmica absoluta.",
+          "A unidade kelvin utiliza o símbolo K e não recebe o símbolo de grau."
+        ]
+      },
+      {
+        "tipo": "formula",
+        "titulo": "FUSÃO DA ÁGUA",
+        "formula": "0 °C = 32 °F = 273,15 K"
+      },
+      {
+        "tipo": "formula",
+        "titulo": "EBULIÇÃO DA ÁGUA",
+        "formula": "100 °C = 212 °F = 373,15 K"
+      }
+    ],
+    "resumo": [
+      "Uma mesma temperatura pode ter valores numéricos diferentes.",
+      "Kelvin não utiliza o símbolo °.",
+      "Celsius possui 100 divisões entre os pontos de referência apresentados.",
+      "Fahrenheit possui 180 divisões no intervalo correspondente."
+    ],
+    "check": {
+      "pergunta": "Qual escrita está correta?",
+      "alternativas": [
+        "300 °K",
+        "300 K",
+        "300 K°"
+      ],
+      "correta": 1
+    }
+  },
+
+  {
+    "id": 6,
+    "titulo": "Conversão entre escalas",
+    "descricao": "Aprenda a relacionar Celsius, Fahrenheit e Kelvin e entenda de onde vêm as fórmulas.",
+    "introducao": "As equações de conversão não precisam ser apenas decoradas. Elas surgem da comparação matemática entre intervalos correspondentes das escalas.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "titulo": "Por que existe uma fórmula?",
+        "paragrafos": [
+          "Celsius, Fahrenheit e Kelvin representam o mesmo fenômeno físico, mas utilizam referências numéricas diferentes.",
+          "Por isso, precisamos estabelecer uma relação matemática entre os valores de cada escala."
+        ]
+      },
+      {
+        "tipo": "formula",
+        "titulo": "RELAÇÃO FUNDAMENTAL",
+        "formula": "C / 5 = (F - 32) / 9 = (K - 273,15) / 5"
+      },
+      {
+        "tipo": "texto",
+        "titulo": "De onde aparecem 5 e 9?",
+        "paragrafos": [
+          "No intervalo entre os pontos de referência apresentados anteriormente, a escala Celsius possui 100 divisões e Fahrenheit possui 180.",
+          "A razão entre esses intervalos é 100/180.",
+          "Dividindo numerador e denominador por 20, obtemos 5/9.",
+          "É daí que aparecem os números 5 e 9 nas relações de conversão."
+        ]
+      },
+      {
+        "tipo": "formula",
+        "titulo": "SIMPLIFICAÇÃO",
+        "formula": "100 / 180 = 5 / 9"
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Por que Fahrenheit possui o -32?",
+        "paragrafos": [
+          "As escalas Celsius e Fahrenheit não começam suas referências no mesmo valor numérico.",
+          "Quando Celsius marca 0 °C, Fahrenheit marca 32 °F.",
+          "Por isso é necessário compensar esse deslocamento ao relacionar as duas escalas."
+        ]
+      },
+      {
+        "tipo": "formula",
+        "titulo": "CELSIUS → FAHRENHEIT",
+        "formula": "F = (9C / 5) + 32"
+      },
+      {
+        "tipo": "formula",
+        "titulo": "FAHRENHEIT → CELSIUS",
+        "formula": "C = 5(F - 32) / 9"
+      },
+      {
+        "tipo": "formula",
+        "titulo": "CELSIUS → KELVIN",
+        "formula": "K = C + 273,15"
+      },
+      {
+        "tipo": "formula",
+        "titulo": "KELVIN → CELSIUS",
+        "formula": "C = K - 273,15"
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "EXEMPLO COMPLETO",
+        "texto": "Para converter 20 °C para Fahrenheit: F = (9 × 20 / 5) + 32. Primeiro, 9 × 20 = 180. Depois, 180 / 5 = 36. Finalmente, 36 + 32 = 68 °F."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "PRATIQUE",
+        "texto": "Na área de Conversões do TermoLab, você pode escolher qualquer combinação entre Celsius, Fahrenheit e Kelvin e acompanhar a resolução passo a passo."
+      }
+    ],
+    "resumo": [
+      "As fórmulas são consequências da proporcionalidade entre escalas.",
+      "100/180 pode ser simplificado para 5/9.",
+      "O deslocamento de 32 precisa ser considerado na escala Fahrenheit.",
+      "Celsius e Kelvin possuem intervalos de mesmo tamanho."
+    ],
+    "check": {
+      "pergunta": "Por que aparece a razão 5/9 na conversão entre Celsius e Fahrenheit?",
+      "alternativas": [
+        "Porque 100/180 pode ser simplificado para 5/9.",
+        "Porque Kelvin possui 9 divisões.",
+        "Porque 5 °C sempre equivalem a 9 °F como temperatura absoluta."
+      ],
+      "correta": 0
+    }
+  },
+
+  {
+    "id": 7,
+    "titulo": "Variação de temperatura",
+    "descricao": "Aprenda a diferenciar uma temperatura de uma variação de temperatura.",
+    "introducao": "Em muitas situações não queremos saber apenas a temperatura de um objeto, mas quanto sua temperatura aumentou ou diminuiu.",
+    "blocos": [
+      {
+        "tipo": "formula",
+        "titulo": "VARIAÇÃO DE TEMPERATURA",
+        "formula": "ΔT = Tfinal - Tinicial"
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "EXEMPLO",
+        "texto": "Se um líquido estava a 20 °C e chegou a 70 °C, sua variação foi ΔT = 70 - 20 = 50 °C."
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Celsius e Kelvin",
+        "paragrafos": [
+          "Uma variação de 1 °C possui o mesmo tamanho que uma variação de 1 K.",
+          "Por isso, se uma temperatura aumenta 20 °C, a variação correspondente também é de 20 K."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "titulo": "E Fahrenheit?",
+        "paragrafos": [
+          "O tamanho do grau Fahrenheit é diferente.",
+          "Para variações, utilizamos a razão 9/5 entre Fahrenheit e Celsius."
+        ]
+      },
+      {
+        "tipo": "formula",
+        "titulo": "VARIAÇÃO C → F",
+        "formula": "ΔF = ΔC × 9/5"
+      }
+    ],
+    "resumo": [
+      "ΔT representa temperatura final menos temperatura inicial.",
+      "Variações em Celsius e Kelvin têm o mesmo valor numérico.",
+      "Para Fahrenheit, a razão das variações é 9/5."
+    ],
+    "check": {
+      "pergunta": "Uma temperatura aumenta de 20 °C para 50 °C. Qual foi a variação?",
+      "alternativas": [
+        "20 °C",
+        "30 °C",
+        "70 °C"
+      ],
+      "correta": 1
+    }
+  },
+
+  {
+    "id": 8,
+    "titulo": "Escalas arbitrárias e calibração",
+    "descricao": "Entenda como novas escalas podem ser construídas usando pontos de referência.",
+    "introducao": "Questões de vestibulares frequentemente criam escalas fictícias. O princípio utilizado é semelhante ao das escalas conhecidas: estabelecer uma correspondência entre pontos.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "titulo": "Construindo uma escala",
+        "paragrafos": [
+          "Podemos imaginar uma escala X que atribua valores próprios a dois estados térmicos conhecidos.",
+          "Conhecendo a correspondência desses dois pontos com outra escala, podemos relacionar matematicamente todos os valores intermediários."
+        ]
+      },
+      {
+        "tipo": "formula",
+        "titulo": "ESCALA X",
+        "formula": "(X - X₁) / (X₂ - X₁) = (C - C₁) / (C₂ - C₁)"
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Como resolver",
+        "paragrafos": [
+          "Primeiro, identifique os dois pontos conhecidos na escala X.",
+          "Depois, identifique os valores correspondentes na escala de comparação.",
+          "Monte uma proporção entre as posições relativas nos dois intervalos.",
+          "Por fim, resolva a equação."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "VESTIBULARES",
+        "texto": "Quando uma questão apresenta uma escala X, Y ou Z desconhecida, procure primeiro os pontos de referência fornecidos pelo enunciado. Não é necessário decorar uma fórmula específica para cada escala fictícia."
+      }
+    ],
+    "resumo": [
+      "Escalas podem ser relacionadas por pontos correspondentes.",
+      "Escalas arbitrárias aparecem com frequência em exercícios.",
+      "A proporcionalidade permite descobrir valores desconhecidos."
+    ],
+    "check": {
+      "pergunta": "Ao resolver uma questão com uma escala fictícia X, o primeiro passo mais útil é:",
+      "alternativas": [
+        "Identificar os pontos de correspondência fornecidos.",
+        "Somar 273,15 obrigatoriamente.",
+        "Multiplicar todos os valores por 9."
+      ],
+      "correta": 0
+    }
+  },
+
+  {
+    "id": 9,
+    "titulo": "Zero absoluto e escala Kelvin",
+    "descricao": "Conheça o limite inferior da escala termodinâmica de temperatura.",
+    "introducao": "A escala Kelvin possui como origem o zero absoluto, conceito fundamental da Termodinâmica e da Termometria.",
+    "blocos": [
+      {
+        "tipo": "formula",
+        "titulo": "ZERO ABSOLUTO",
+        "formula": "0 K = -273,15 °C"
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Escala absoluta",
+        "paragrafos": [
+          "A escala Kelvin é utilizada amplamente na Física.",
+          "Seu zero corresponde ao zero absoluto.",
+          "Temperaturas termodinâmicas não assumem valores abaixo de 0 K."
+        ]
+      },
+      {
+        "tipo": "formula",
+        "titulo": "CONVERSÃO",
+        "formula": "K = C + 273,15"
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "EXEMPLO",
+        "texto": "Uma temperatura de 25 °C corresponde a aproximadamente 298,15 K, pois K = 25 + 273,15."
+      },
+      {
+        "tipo": "nota",
+        "titulo": "ATENÇÃO",
+        "texto": "Associar 0 K simplesmente à ideia de que todas as partículas ficam completamente paradas é uma simplificação inadequada."
+      }
+    ],
+    "resumo": [
+      "0 K corresponde a -273,15 °C.",
+      "Kelvin é uma escala absoluta.",
+      "A unidade é escrita K, sem símbolo de grau.",
+      "Não existem temperaturas termodinâmicas abaixo de 0 K."
+    ],
+    "check": {
+      "pergunta": "Qual valor corresponde ao zero absoluto em Celsius?",
+      "alternativas": [
+        "-273,15 °C",
+        "0 °C",
+        "273,15 °C"
+      ],
+      "correta": 0
+    }
+  },
+
+  {
+    "id": 10,
+    "titulo": "Termometria moderna e evolução dos termômetros",
+    "descricao": "Conheça tecnologias modernas de medição e veja como os termômetros evoluíram.",
+    "introducao": "A medição de temperatura passou por diferentes tecnologias, desde instrumentos baseados na expansão de substâncias até sensores eletrônicos e sistemas infravermelhos.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "titulo": "Medição sem contato",
+        "paragrafos": [
+          "Nem todo termômetro precisa entrar diretamente em contato com o objeto medido.",
+          "Corpos emitem radiação eletromagnética relacionada à sua temperatura.",
+          "Instrumentos infravermelhos podem utilizar essa emissão para estimar a temperatura."
+        ]
+      },
+
+      {
+        "tipo": "imagem",
+        "src": "assets/imagens/radiacao_temperatura.png",
+        "alt": "Curvas de radiação correspondentes a diferentes temperaturas",
+        "legenda": "Representação visual da relação entre temperatura e emissão de radiação."
+      },
+
+      {
+        "tipo": "texto",
+        "titulo": "Temperatura e radiação",
+        "paragrafos": [
+          "A distribuição da radiação térmica emitida por um corpo depende de sua temperatura.",
+          "À medida que a temperatura muda, também muda a distribuição da energia emitida em diferentes comprimentos de onda.",
+          "Esse comportamento permite desenvolver técnicas de medição de temperatura sem contato."
+        ]
+      },
+
+      {
+        "tipo": "imagem",
+        "src": "assets/imagens/espectro_incandescente.png",
+        "alt": "Espectro de uma fonte incandescente",
+        "legenda": "Exemplo visual de uma distribuição espectral associada à emissão térmica."
+      },
+
+      {
+        "tipo": "texto",
+        "titulo": "Uma longa evolução",
+        "paragrafos": [
+          "A história da Termometria envolve o desenvolvimento de termoscópios, escalas termométricas, termômetros de líquido, instrumentos clínicos e sensores modernos.",
+          "Ao longo do tempo, os instrumentos se tornaram mais adequados a diferentes aplicações e métodos de medição.",
+          "Hoje existem sensores eletrônicos, termômetros digitais e instrumentos capazes de realizar medições sem contato."
+        ]
+      },
+
+      {
+        "tipo": "imagem",
+        "src": "assets/imagens/historia_termometros.png",
+        "alt": "Linha histórica da evolução dos termômetros",
+        "legenda": "Linha histórica ilustrativa da evolução dos instrumentos usados para medir temperatura."
+      },
+
+      {
+        "tipo": "exemplo",
+        "titulo": "NO COTIDIANO",
+        "texto": "Termômetros digitais clínicos, sensores de aparelhos eletrônicos, sistemas industriais e termômetros infravermelhos são exemplos de aplicações modernas da medição de temperatura."
+      },
+
+      {
+        "tipo": "nota",
+        "titulo": "REVISÃO FINAL",
+        "texto": "Ao terminar esta fase, revise temperatura, equilíbrio térmico, propriedades termométricas, termômetros, escalas, conversões, variação de temperatura, escalas arbitrárias e zero absoluto."
+      }
+    ],
+    "resumo": [
+      "Existem diferentes tecnologias para medir temperatura.",
+      "Alguns instrumentos realizam medições sem contato.",
+      "A radiação emitida por um corpo possui relação com sua temperatura.",
+      "A Termometria evoluiu de instrumentos mecânicos para sistemas eletrônicos e ópticos."
+    ],
+    "check": {
+      "pergunta": "Um termômetro infravermelho pode estimar temperatura principalmente analisando:",
+      "alternativas": [
+        "A radiação emitida pelo corpo.",
+        "A massa total do corpo.",
+        "A quantidade de matéria do termômetro."
+      ],
+      "correta": 0
+    }
+  }
+]

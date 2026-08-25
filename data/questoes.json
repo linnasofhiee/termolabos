@@ -1,0 +1,805 @@
+[
+{
+"id":1,
+"nivel":"facil",
+"tema":"temperatura",
+"origem":"TERMOLAB",
+"enunciado":"Qual grandeza física caracteriza o estado térmico de um sistema?",
+"alternativas":["Temperatura","Massa","Comprimento","Velocidade"],
+"correta":0,
+"explicacao":"A temperatura é a grandeza física utilizada para caracterizar e comparar estados térmicos."
+},
+{
+"id":2,
+"nivel":"facil",
+"tema":"sensação térmica",
+"origem":"TERMOLAB",
+"enunciado":"Por que o tato não é um instrumento confiável para medir temperatura?",
+"alternativas":["Porque a sensação térmica pode depender de outros fatores","Porque o corpo não percebe frio","Porque toda superfície possui a mesma temperatura","Porque o tato mede apenas Fahrenheit"],
+"correta":0,
+"explicacao":"A sensação térmica pode ser influenciada por condições anteriores e por propriedades como a condutividade térmica."
+},
+{
+"id":3,
+"nivel":"facil",
+"tema":"equilíbrio térmico",
+"origem":"TERMOLAB",
+"enunciado":"Dois corpos estão em equilíbrio térmico quando possuem:",
+"alternativas":["A mesma temperatura","A mesma massa","O mesmo volume","A mesma densidade"],
+"correta":0,
+"explicacao":"Equilíbrio térmico ocorre quando os sistemas apresentam a mesma temperatura."
+},
+{
+"id":4,
+"nivel":"facil",
+"tema":"termômetros",
+"origem":"TERMOLAB",
+"enunciado":"Qual é a função principal de um termômetro?",
+"alternativas":["Medir temperatura","Medir massa","Medir pressão exclusivamente","Medir comprimento"],
+"correta":0,
+"explicacao":"O termômetro é um instrumento utilizado para medir temperatura por meio de uma propriedade termométrica."
+},
+{
+"id":5,
+"nivel":"facil",
+"tema":"Kelvin",
+"origem":"TERMOLAB",
+"enunciado":"Qual forma de escrita está correta para uma temperatura na escala Kelvin?",
+"alternativas":["300 K","300 °K","300 K°","300 °Kelvin"],
+"correta":0,
+"explicacao":"A unidade kelvin utiliza apenas o símbolo K, sem o símbolo de grau."
+},
+{
+"id":6,
+"nivel":"facil",
+"tema":"escalas",
+"origem":"TERMOLAB",
+"enunciado":"Em condições usuais de referência escolar, a fusão da água corresponde a:",
+"alternativas":["0 °C","32 °C","100 °C","273 °C"],
+"correta":0,
+"explicacao":"Na escala Celsius, utiliza-se 0 °C como referência para a fusão do gelo em condições adequadas."
+},
+{
+"id":7,
+"nivel":"facil",
+"tema":"escalas",
+"origem":"TERMOLAB",
+"enunciado":"Qual temperatura Fahrenheit corresponde a 0 °C?",
+"alternativas":["32 °F","0 °F","100 °F","212 °F"],
+"correta":0,
+"explicacao":"0 °C corresponde a 32 °F."
+},
+{
+"id":8,
+"nivel":"facil",
+"tema":"Kelvin",
+"origem":"TERMOLAB",
+"enunciado":"Aproximadamente, 0 °C corresponde a:",
+"alternativas":["273,15 K","0 K","100 K","373,15 K"],
+"correta":0,
+"explicacao":"Usamos K = C + 273,15. Portanto, 0 °C corresponde a 273,15 K."
+},
+{
+"id":9,
+"nivel":"facil",
+"tema":"zero absoluto",
+"origem":"TERMOLAB",
+"enunciado":"O zero absoluto corresponde a:",
+"alternativas":["0 K","0 °C","32 °F","100 K"],
+"correta":0,
+"explicacao":"Por definição, o zero absoluto corresponde a 0 K, aproximadamente -273,15 °C."
+},
+{
+"id":10,
+"nivel":"facil",
+"tema":"mercúrio",
+"origem":"TERMOLAB",
+"enunciado":"Qual símbolo químico representa o mercúrio?",
+"alternativas":["Hg","Me","Mc","Mr"],
+"correta":0,
+"explicacao":"O símbolo químico do mercúrio é Hg."
+},
+{
+"id":11,
+"nivel":"facil",
+"tema":"termômetros",
+"origem":"TERMOLAB",
+"enunciado":"Em um termômetro de líquido, a mudança de temperatura pode ser observada por meio da variação:",
+"alternativas":["Do volume do líquido","Da massa do vidro","Do número de átomos","Da carga elétrica do líquido"],
+"correta":0,
+"explicacao":"A dilatação ou contração do líquido altera seu volume e, consequentemente, a altura da coluna."
+},
+{
+"id":12,
+"nivel":"facil",
+"tema":"Celsius",
+"origem":"TERMOLAB",
+"enunciado":"Em condições usuais de pressão atmosférica, a ebulição da água ocorre aproximadamente a:",
+"alternativas":["100 °C","0 °C","32 °C","273 °C"],
+"correta":0,
+"explicacao":"Ao nível de referência, a água ferve aproximadamente a 100 °C."
+},
+{
+"id":13,
+"nivel":"facil",
+"tema":"Fahrenheit",
+"origem":"TERMOLAB",
+"enunciado":"100 °C correspondem a aproximadamente:",
+"alternativas":["212 °F","100 °F","180 °F","32 °F"],
+"correta":0,
+"explicacao":"Aplicando F = 9C/5 + 32, obtemos 212 °F."
+},
+{
+"id":14,
+"nivel":"facil",
+"tema":"conversão",
+"origem":"TERMOLAB",
+"enunciado":"Para converter Celsius em Kelvin, utilizamos:",
+"alternativas":["K = C + 273,15","K = C - 273,15","K = C × 9/5","K = C + 32"],
+"correta":0,
+"explicacao":"As escalas Celsius e Kelvin possuem intervalos de mesmo tamanho, mas origens diferentes."
+},
+{
+"id":15,
+"nivel":"facil",
+"tema":"variação",
+"origem":"TERMOLAB",
+"enunciado":"Uma temperatura passa de 10 °C para 30 °C. Qual foi a variação?",
+"alternativas":["20 °C","40 °C","30 °C","10 °C"],
+"correta":0,
+"explicacao":"ΔT = 30 - 10 = 20 °C."
+},
+{
+"id":16,
+"nivel":"facil",
+"tema":"variação",
+"origem":"TERMOLAB",
+"enunciado":"Uma variação de 10 °C corresponde numericamente a qual variação em Kelvin?",
+"alternativas":["10 K","283 K","18 K","263 K"],
+"correta":0,
+"explicacao":"Os intervalos Celsius e Kelvin têm o mesmo tamanho, portanto ΔC = ΔK."
+},
+{
+"id":17,
+"nivel":"facil",
+"tema":"termômetros",
+"origem":"TERMOLAB",
+"enunciado":"O tubo fino de um termômetro de líquido é chamado de:",
+"alternativas":["Capilar","Calorímetro","Barômetro","Manômetro"],
+"correta":0,
+"explicacao":"O tubo capilar possui pequeno diâmetro e torna a dilatação do líquido mais perceptível."
+},
+{
+"id":18,
+"nivel":"facil",
+"tema":"escalas",
+"origem":"TERMOLAB",
+"enunciado":"Qual escala é considerada absoluta?",
+"alternativas":["Kelvin","Celsius","Fahrenheit","Todas"],
+"correta":0,
+"explicacao":"Kelvin é uma escala termodinâmica absoluta."
+},
+{
+"id":19,
+"nivel":"facil",
+"tema":"cotidiano",
+"origem":"TERMOLAB",
+"enunciado":"Qual valor é uma referência aproximada comum para temperatura ambiente?",
+"alternativas":["25 °C","100 °C","0 K","212 °C"],
+"correta":0,
+"explicacao":"25 °C é frequentemente utilizado como referência didática para um ambiente."
+},
+{
+"id":20,
+"nivel":"facil",
+"tema":"equilíbrio térmico",
+"origem":"TERMOLAB",
+"enunciado":"Antes de ler um termômetro em contato com um corpo, devemos normalmente aguardar porque:",
+"alternativas":["É necessário que o sistema e o termômetro atinjam equilíbrio térmico","O termômetro precisa aumentar sua massa","A escala precisa mudar de unidade","O vidro precisa evaporar"],
+"correta":0,
+"explicacao":"A leitura representa adequadamente a temperatura quando termômetro e sistema atingem equilíbrio térmico."
+},
+
+{
+"id":21,
+"nivel":"medio",
+"tema":"conversão",
+"origem":"TERMOLAB",
+"enunciado":"Converta 20 °C para Fahrenheit.",
+"alternativas":["68 °F","52 °F","36 °F","77 °F"],
+"correta":0,
+"explicacao":"F = 9×20/5 + 32 = 36 + 32 = 68 °F."
+},
+{
+"id":22,
+"nivel":"medio",
+"tema":"conversão",
+"origem":"TERMOLAB",
+"enunciado":"Converta 68 °F para Celsius.",
+"alternativas":["20 °C","36 °C","10 °C","32 °C"],
+"correta":0,
+"explicacao":"C = 5(68 - 32)/9 = 5×36/9 = 20 °C."
+},
+{
+"id":23,
+"nivel":"medio",
+"tema":"Kelvin",
+"origem":"TERMOLAB",
+"enunciado":"25 °C correspondem a:",
+"alternativas":["298,15 K","248,15 K","273,15 K","310,15 K"],
+"correta":0,
+"explicacao":"K = 25 + 273,15 = 298,15 K."
+},
+{
+"id":24,
+"nivel":"medio",
+"tema":"Kelvin",
+"origem":"TERMOLAB",
+"enunciado":"300 K correspondem aproximadamente a:",
+"alternativas":["26,85 °C","573,15 °C","-26,85 °C","300 °C"],
+"correta":0,
+"explicacao":"C = 300 - 273,15 = 26,85 °C."
+},
+{
+"id":25,
+"nivel":"medio",
+"tema":"variação",
+"origem":"TERMOLAB",
+"enunciado":"Uma temperatura aumenta 25 °C. Qual é a variação correspondente em Fahrenheit?",
+"alternativas":["45 °F","25 °F","57 °F","77 °F"],
+"correta":0,
+"explicacao":"Para variações, ΔF = ΔC × 9/5 = 25 × 1,8 = 45 °F."
+},
+{
+"id":26,
+"nivel":"medio",
+"tema":"função termométrica",
+"origem":"TERMOLAB",
+"enunciado":"Se uma escala X obedece a X = 2C + 10, qual valor X corresponde a 20 °C?",
+"alternativas":["50","40","30","60"],
+"correta":0,
+"explicacao":"X = 2×20 + 10 = 50."
+},
+{
+"id":27,
+"nivel":"medio",
+"tema":"função termométrica",
+"origem":"TERMOLAB",
+"enunciado":"Uma propriedade termométrica x varia linearmente segundo T = 4x - 20. Para x = 15, a temperatura é:",
+"alternativas":["40","60","20","80"],
+"correta":0,
+"explicacao":"T = 4×15 - 20 = 60 - 20 = 40."
+},
+{
+"id":28,
+"nivel":"medio",
+"tema":"escalas",
+"origem":"TERMOLAB",
+"enunciado":"Por que a razão 5/9 aparece na relação Celsius-Fahrenheit?",
+"alternativas":["Porque 100/180 simplifica para 5/9","Porque Fahrenheit começa em 5","Porque Celsius possui 9 pontos fixos","Porque Kelvin vale 5/9 de Celsius"],
+"correta":0,
+"explicacao":"O intervalo Celsius entre as referências é 100 e o Fahrenheit correspondente é 180; 100/180 = 5/9."
+},
+{
+"id":29,
+"nivel":"medio",
+"tema":"Fahrenheit",
+"origem":"TERMOLAB",
+"enunciado":"Qual temperatura possui o mesmo valor numérico nas escalas Celsius e Fahrenheit?",
+"alternativas":["-40°","0°","32°","100°"],
+"correta":0,
+"explicacao":"Igualando F=C: C = 9C/5 + 32. Resolvendo, C = -40."
+},
+{
+"id":30,
+"nivel":"medio",
+"tema":"zero absoluto",
+"origem":"TERMOLAB",
+"enunciado":"Uma temperatura de -73,15 °C corresponde a:",
+"alternativas":["200 K","346,3 K","73,15 K","273,15 K"],
+"correta":0,
+"explicacao":"K = -73,15 + 273,15 = 200 K."
+},
+{
+"id":31,
+"nivel":"medio",
+"tema":"cotidiano",
+"origem":"TERMOLAB",
+"enunciado":"Um forno está a 200 °C. Qual é aproximadamente sua temperatura em Kelvin?",
+"alternativas":["473,15 K","73,15 K","200 K","573,15 K"],
+"correta":0,
+"explicacao":"K = 200 + 273,15 = 473,15 K."
+},
+{
+"id":32,
+"nivel":"medio",
+"tema":"conversão",
+"origem":"TERMOLAB",
+"enunciado":"Uma temperatura de 95 °F corresponde a:",
+"alternativas":["35 °C","63 °C","25 °C","45 °C"],
+"correta":0,
+"explicacao":"C = 5(95 - 32)/9 = 5×63/9 = 35 °C."
+},
+{
+"id":33,
+"nivel":"medio",
+"tema":"variação",
+"origem":"TERMOLAB",
+"enunciado":"Um sistema passa de -10 °C para 30 °C. Qual é sua variação de temperatura?",
+"alternativas":["40 °C","20 °C","30 °C","-40 °C"],
+"correta":0,
+"explicacao":"ΔT = 30 - (-10) = 40 °C."
+},
+{
+"id":34,
+"nivel":"medio",
+"tema":"termômetros",
+"origem":"TERMOLAB",
+"enunciado":"Em um termômetro de resistência, qual propriedade pode atuar como grandeza termométrica?",
+"alternativas":["Resistência elétrica","Massa","Velocidade","Carga total"],
+"correta":0,
+"explicacao":"Termômetros de resistência utilizam a mudança da resistência elétrica com a temperatura."
+},
+{
+"id":35,
+"nivel":"medio",
+"tema":"mercúrio",
+"origem":"TERMOLAB",
+"enunciado":"Qual característica do tubo capilar aumenta a sensibilidade visual do termômetro de líquido?",
+"alternativas":["Seu pequeno diâmetro","Sua grande massa","Sua alta largura","Sua cor externa"],
+"correta":0,
+"explicacao":"Um tubo estreito transforma pequenas variações de volume em alterações maiores na altura da coluna."
+},
+{
+"id":36,
+"nivel":"medio",
+"tema":"escalas",
+"origem":"TERMOLAB",
+"enunciado":"Uma variação de 50 K corresponde a qual variação em Celsius?",
+"alternativas":["50 °C","323,15 °C","-223,15 °C","90 °C"],
+"correta":0,
+"explicacao":"Uma variação de 1 K possui o mesmo tamanho de uma variação de 1 °C."
+},
+{
+"id":37,
+"nivel":"medio",
+"tema":"conversão",
+"origem":"TERMOLAB",
+"enunciado":"Qual expressão converte Fahrenheit diretamente para Celsius?",
+"alternativas":["C = 5(F - 32)/9","C = 9F/5 + 32","C = F + 273,15","C = 5F/9 + 32"],
+"correta":0,
+"explicacao":"A expressão correta é C = 5(F - 32)/9."
+},
+{
+"id":38,
+"nivel":"medio",
+"tema":"Kelvin",
+"origem":"TERMOLAB",
+"enunciado":"373,15 K correspondem aproximadamente a:",
+"alternativas":["100 °C","0 °C","32 °C","273 °C"],
+"correta":0,
+"explicacao":"C = 373,15 - 273,15 = 100 °C."
+},
+{
+"id":39,
+"nivel":"medio",
+"tema":"equilíbrio térmico",
+"origem":"TERMOLAB",
+"enunciado":"Um termômetro inicialmente a 20 °C é colocado em um líquido a 60 °C. Após tempo suficiente, a leitura estabiliza em 60 °C. Isso indica:",
+"alternativas":["Equilíbrio térmico entre termômetro e líquido","Aumento da massa do termômetro","Mudança da escala Celsius","Evaporação completa do líquido"],
+"correta":0,
+"explicacao":"A estabilização indica que termômetro e líquido atingiram a mesma temperatura."
+},
+{
+"id":40,
+"nivel":"medio",
+"tema":"escalas arbitrárias",
+"origem":"TERMOLAB",
+"enunciado":"Em uma escala X, 0 °C corresponde a 10 °X e 100 °C corresponde a 210 °X. Qual valor X corresponde a 50 °C?",
+"alternativas":["110 °X","100 °X","55 °X","120 °X"],
+"correta":0,
+"explicacao":"50 °C está no meio do intervalo. Entre 10 e 210, o valor intermediário é 110 °X."
+},
+
+{
+"id":41,
+"nivel":"dificil",
+"tema":"escalas arbitrárias",
+"origem":"TERMOLAB",
+"enunciado":"Uma escala X atribui -20 °X a 0 °C e 180 °X a 100 °C. Qual valor X corresponde a 30 °C?",
+"alternativas":["40 °X","60 °X","20 °X","80 °X"],
+"correta":0,
+"explicacao":"A amplitude X é 200 para 100 °C, logo X varia 2 por °C. X = -20 + 2×30 = 40 °X."
+},
+{
+"id":42,
+"nivel":"dificil",
+"tema":"função termométrica",
+"origem":"TERMOLAB",
+"enunciado":"Um termômetro experimental apresenta x=10 no gelo fundente e x=50 na água em ebulição. Admitindo relação linear, qual temperatura corresponde a x=30?",
+"alternativas":["50 °C","40 °C","75 °C","25 °C"],
+"correta":0,
+"explicacao":"x=30 fica exatamente no meio entre 10 e 50; portanto corresponde ao meio entre 0 °C e 100 °C: 50 °C."
+},
+{
+"id":43,
+"nivel":"dificil",
+"tema":"conversão",
+"origem":"TERMOLAB",
+"enunciado":"Uma temperatura possui valor Fahrenheit igual ao dobro de seu valor Celsius. Qual é essa temperatura Celsius?",
+"alternativas":["160 °C","80 °C","40 °C","320 °C"],
+"correta":0,
+"explicacao":"F=2C e F=9C/5+32. Então 2C-1,8C=32, logo 0,2C=32 e C=160 °C."
+},
+{
+"id":44,
+"nivel":"dificil",
+"tema":"conversão",
+"origem":"TERMOLAB",
+"enunciado":"Qual valor Celsius corresponde a uma leitura Fahrenheit numericamente 20 unidades maior?",
+"alternativas":["-15 °C","15 °C","25 °C","-25 °C"],
+"correta":0,
+"explicacao":"F=C+20 e F=1,8C+32. Então C+20=1,8C+32, logo -12=0,8C e C=-15 °C."
+},
+{
+"id":45,
+"nivel":"dificil",
+"tema":"Kelvin",
+"origem":"TERMOLAB",
+"enunciado":"A temperatura de um corpo aumenta de 250 K para 310 K. Qual é a variação em Fahrenheit?",
+"alternativas":["108 °F","60 °F","333 °F","140 °F"],
+"correta":0,
+"explicacao":"ΔK=60 K, portanto ΔC=60 °C. ΔF=60×9/5=108 °F."
+},
+{
+"id":46,
+"nivel":"dificil",
+"tema":"função termométrica",
+"origem":"TERMOLAB",
+"enunciado":"Uma escala X é definida por X = 3C - 15. Qual valor Celsius corresponde a 120 °X?",
+"alternativas":["45 °C","35 °C","40 °C","50 °C"],
+"correta":0,
+"explicacao":"120=3C-15. Logo 3C=135 e C=45 °C."
+},
+{
+"id":47,
+"nivel":"dificil",
+"tema":"escalas arbitrárias",
+"origem":"TERMOLAB",
+"enunciado":"Na escala A, o gelo fundente marca -10 °A e a ebulição da água 140 °A. Na escala B, esses mesmos pontos são 20 °B e 320 °B. Qual valor B corresponde a 65 °A?",
+"alternativas":["170 °B","150 °B","160 °B","190 °B"],
+"correta":0,
+"explicacao":"65 está no meio entre -10 e 140. Portanto corresponde ao meio entre 20 e 320: 170 °B."
+},
+{
+"id":48,
+"nivel":"dificil",
+"tema":"variação",
+"origem":"TERMOLAB",
+"enunciado":"Um corpo sofre uma redução de temperatura de 72 °F. Qual é a redução correspondente em Celsius?",
+"alternativas":["40 °C","72 °C","22,2 °C","129,6 °C"],
+"correta":0,
+"explicacao":"Para variações, ΔC=5ΔF/9=5×72/9=40 °C."
+},
+{
+"id":49,
+"nivel":"dificil",
+"tema":"Kelvin",
+"origem":"TERMOLAB",
+"enunciado":"Um corpo inicialmente a 27 °C tem sua temperatura absoluta duplicada em Kelvin. Qual será aproximadamente sua temperatura final em Celsius?",
+"alternativas":["327 °C","54 °C","600 °C","273 °C"],
+"correta":0,
+"explicacao":"27 °C≈300,15 K. Duplicando: 600,3 K. Voltando para Celsius: ≈327,15 °C."
+},
+{
+"id":50,
+"nivel":"dificil",
+"tema":"escalas",
+"origem":"TERMOLAB",
+"enunciado":"Uma escala X tem 80 divisões entre os mesmos dois estados que correspondem a 100 divisões Celsius. Uma variação de 25 °C equivale a:",
+"alternativas":["20 °X","31,25 °X","25 °X","45 °X"],
+"correta":0,
+"explicacao":"80/100=0,8. Logo 25×0,8=20 °X."
+},
+{
+"id":51,
+"nivel":"dificil",
+"tema":"função termométrica",
+"origem":"TERMOLAB",
+"enunciado":"A altura h de uma coluna varia linearmente com a temperatura: h=2+0,4T. Qual temperatura corresponde a h=22?",
+"alternativas":["50 °C","55 °C","40 °C","60 °C"],
+"correta":0,
+"explicacao":"22=2+0,4T. Então 20=0,4T e T=50 °C."
+},
+{
+"id":52,
+"nivel":"dificil",
+"tema":"função termométrica",
+"origem":"TERMOLAB",
+"enunciado":"Um sensor obedece T=5R-100. Se sua resistência indicada é R=30, qual é a temperatura?",
+"alternativas":["50 °C","150 °C","30 °C","-50 °C"],
+"correta":0,
+"explicacao":"T=5×30-100=150-100=50 °C."
+},
+{
+"id":53,
+"nivel":"dificil",
+"tema":"conversão",
+"origem":"TERMOLAB",
+"enunciado":"Uma temperatura é 313,15 K. Qual é seu valor Fahrenheit?",
+"alternativas":["104 °F","72 °F","40 °F","313 °F"],
+"correta":0,
+"explicacao":"313,15 K=40 °C. Então F=9×40/5+32=72+32=104 °F."
+},
+{
+"id":54,
+"nivel":"dificil",
+"tema":"escalas arbitrárias",
+"origem":"TERMOLAB",
+"enunciado":"Uma escala X marca 20 no ponto correspondente a 0 °C e 70 no ponto correspondente a 50 °C. Qual temperatura Celsius corresponde a X=100?",
+"alternativas":["80 °C","100 °C","70 °C","60 °C"],
+"correta":0,
+"explicacao":"A escala varia 50 unidades X para 50 °C, razão 1:1. X=100 está 80 acima de 20, portanto C=80 °C."
+},
+{
+"id":55,
+"nivel":"dificil",
+"tema":"variação",
+"origem":"TERMOLAB",
+"enunciado":"A mínima de um dia foi -15 °C e a máxima 35 °C. Qual amplitude térmica em Fahrenheit?",
+"alternativas":["90 °F","50 °F","58 °F","122 °F"],
+"correta":0,
+"explicacao":"A amplitude é 50 °C. Em Fahrenheit: ΔF=50×9/5=90 °F."
+},
+{
+"id":56,
+"nivel":"dificil",
+"tema":"Kelvin",
+"origem":"TERMOLAB",
+"enunciado":"Dois corpos estão a 250 K e 350 K. A diferença entre suas temperaturas, em Celsius, é:",
+"alternativas":["100 °C","373,15 °C","273,15 °C","50 °C"],
+"correta":0,
+"explicacao":"Diferenças de temperatura têm o mesmo valor numérico em Kelvin e Celsius. Portanto, 350-250=100 °C."
+},
+{
+"id":57,
+"nivel":"dificil",
+"tema":"Fahrenheit",
+"origem":"TERMOLAB",
+"enunciado":"Um termômetro Fahrenheit indica 122 °F. Qual é a temperatura em Kelvin?",
+"alternativas":["323,15 K","395,15 K","273,15 K","333,15 K"],
+"correta":0,
+"explicacao":"122 °F=50 °C. Então K=50+273,15=323,15 K."
+},
+{
+"id":58,
+"nivel":"dificil",
+"tema":"calibração",
+"origem":"TERMOLAB",
+"enunciado":"Um termômetro defeituoso marca 5 °X quando a temperatura real é 0 °C e 105 °X quando é 100 °C. Qual leitura X corresponde a 40 °C?",
+"alternativas":["45 °X","40 °X","50 °X","35 °X"],
+"correta":0,
+"explicacao":"A escala mantém o mesmo tamanho de intervalo, mas está deslocada em +5. Logo 40 °C→45 °X."
+},
+{
+"id":59,
+"nivel":"dificil",
+"tema":"escalas",
+"origem":"TERMOLAB",
+"enunciado":"Uma escala Y usa 30 °Y para 0 °C e 230 °Y para 100 °C. Qual a relação correta?",
+"alternativas":["Y = 2C + 30","Y = C + 30","Y = 5C/9 + 30","Y = 2C - 30"],
+"correta":0,
+"explicacao":"A variação Y é 200 para 100 °C, portanto coeficiente 2. Como C=0 dá Y=30, Y=2C+30."
+},
+{
+"id":60,
+"nivel":"dificil",
+"tema":"conversão",
+"origem":"TERMOLAB",
+"enunciado":"Uma temperatura Celsius é aumentada em 30 °C. Qual é a alteração correspondente na leitura Kelvin e Fahrenheit, respectivamente?",
+"alternativas":["30 K e 54 °F","303,15 K e 86 °F","30 K e 30 °F","54 K e 30 °F"],
+"correta":0,
+"explicacao":"ΔK=ΔC=30. Já ΔF=30×9/5=54 °F."
+},
+
+{
+"id":61,
+"nivel":"vestibular",
+"tema":"variação",
+"origem":"ITA — ADAPTADA",
+"enunciado":"A diferença entre a maior temperatura de um verão e a menor temperatura de um inverno foi de 60 °C. Qual é essa diferença na escala Fahrenheit?",
+"alternativas":["108 °F","60 °F","92 °F","140 °F","33 °F"],
+"correta":0,
+"explicacao":"Como se trata de variação, não usamos o +32. ΔF=60×9/5=108 °F."
+},
+{
+"id":62,
+"nivel":"vestibular",
+"tema":"conversão",
+"origem":"MATERIAL — ADAPTADA",
+"enunciado":"Uma viajante observa 28,4 °F em um painel meteorológico. Qual é aproximadamente essa temperatura em Celsius?",
+"alternativas":["-2 °C","0 °C","2 °C","-1 °C","1 °C"],
+"correta":0,
+"explicacao":"C=5(28,4-32)/9=5(-3,6)/9=-2 °C."
+},
+{
+"id":63,
+"nivel":"vestibular",
+"tema":"Kelvin",
+"origem":"TERMOLAB — ESTILO ENEM",
+"enunciado":"Um forno industrial opera a 200 °C. Para um relatório científico, a temperatura deve ser registrada em Kelvin. O valor adequado é aproximadamente:",
+"alternativas":["473,15 K","73,15 K","200 K","273,15 K","573,15 K"],
+"correta":0,
+"explicacao":"K=C+273,15=200+273,15=473,15 K."
+},
+{
+"id":64,
+"nivel":"vestibular",
+"tema":"cotidiano",
+"origem":"TERMOLAB — ESTILO ENEM",
+"enunciado":"Uma reportagem informa que a temperatura subiu de 18 °C para 28 °C. Um leitor nos Estados Unidos deseja saber apenas a variação em Fahrenheit. Essa variação é:",
+"alternativas":["18 °F","10 °F","50 °F","82,4 °F","46,4 °F"],
+"correta":0,
+"explicacao":"A variação foi 10 °C. Em Fahrenheit, ΔF=10×9/5=18 °F."
+},
+{
+"id":65,
+"nivel":"vestibular",
+"tema":"equilíbrio térmico",
+"origem":"TERMOLAB — ESTILO VESTIBULAR",
+"enunciado":"Ao medir a temperatura de uma amostra, um estudante aguarda até a leitura do termômetro permanecer constante. Esse procedimento busca garantir:",
+"alternativas":["Equilíbrio térmico entre amostra e termômetro","Igualdade de massas","Conservação do volume","Zero absoluto","Aumento da pressão"],
+"correta":0,
+"explicacao":"A leitura estabilizada é associada ao estabelecimento do equilíbrio térmico."
+},
+{
+"id":66,
+"nivel":"vestibular",
+"tema":"sensação térmica",
+"origem":"TERMOLAB — ESTILO ENEM",
+"enunciado":"Uma bancada metálica e uma peça de madeira permanecem várias horas no mesmo laboratório. Ao tocá-las, o metal parece mais frio. A melhor explicação é:",
+"alternativas":["A sensação térmica depende também da transferência de energia e das propriedades dos materiais","O metal necessariamente está a temperatura menor","A madeira cria calor","O tato mede apenas Kelvin","A temperatura do metal é sempre zero"],
+"correta":0,
+"explicacao":"Materiais à mesma temperatura podem produzir sensações diferentes devido a propriedades como condutividade térmica."
+},
+{
+"id":67,
+"nivel":"vestibular",
+"tema":"escalas arbitrárias",
+"origem":"TERMOLAB — ESTILO FUVEST",
+"enunciado":"Uma escala X marca 20 °X para 0 °C e 220 °X para 100 °C. Qual leitura X corresponde a 30 °C?",
+"alternativas":["80 °X","60 °X","30 °X","90 °X","100 °X"],
+"correta":0,
+"explicacao":"A escala cresce 200 °X em 100 °C, ou 2 °X por °C. X=20+2×30=80 °X."
+},
+{
+"id":68,
+"nivel":"vestibular",
+"tema":"função termométrica",
+"origem":"TERMOLAB — ESTILO UNESP",
+"enunciado":"A indicação x de um sensor se relaciona à temperatura Celsius por C=2x-10. Quando o sensor registra x=25, a temperatura é:",
+"alternativas":["40 °C","50 °C","30 °C","15 °C","60 °C"],
+"correta":0,
+"explicacao":"C=2×25-10=50-10=40 °C."
+},
+{
+"id":69,
+"nivel":"vestibular",
+"tema":"zero absoluto",
+"origem":"TERMOLAB — ESTILO ENEM",
+"enunciado":"Um laboratório registra a temperatura de uma amostra como 50 K. Sobre essa medida, é correto afirmar que corresponde aproximadamente a:",
+"alternativas":["-223,15 °C","50 °C","323,15 °C","-50 °C","223,15 °C"],
+"correta":0,
+"explicacao":"C=K-273,15=50-273,15=-223,15 °C."
+},
+{
+"id":70,
+"nivel":"vestibular",
+"tema":"termômetros",
+"origem":"TERMOLAB — ESTILO VESTIBULAR",
+"enunciado":"Em um termômetro de líquido, o capilar é construído com pequeno diâmetro principalmente para:",
+"alternativas":["Tornar pequenas variações de volume mais perceptíveis na altura da coluna","Diminuir a temperatura do líquido","Aumentar a massa do mercúrio","Impedir qualquer dilatação","Eliminar o equilíbrio térmico"],
+"correta":0,
+"explicacao":"Quanto mais estreito o capilar, maior a variação de altura para uma mesma variação de volume."
+},
+{
+"id":71,
+"nivel":"vestibular",
+"tema":"variação",
+"origem":"TERMOLAB — ESTILO ENEM",
+"enunciado":"Durante um processo, a temperatura de uma substância passa de 280 K para 340 K. A variação correspondente na escala Celsius vale:",
+"alternativas":["60 °C","340 °C","280 °C","333,15 °C","6 °C"],
+"correta":0,
+"explicacao":"Diferenças em Kelvin e Celsius possuem o mesmo valor numérico: 340-280=60."
+},
+{
+"id":72,
+"nivel":"vestibular",
+"tema":"conversão",
+"origem":"TERMOLAB — ESTILO VESTIBULAR",
+"enunciado":"Uma cidade registra 104 °F em uma tarde muito quente. Essa temperatura corresponde a:",
+"alternativas":["40 °C","72 °C","50 °C","32 °C","20 °C"],
+"correta":0,
+"explicacao":"C=5(104-32)/9=5×72/9=40 °C."
+},
+{
+"id":73,
+"nivel":"vestibular",
+"tema":"Kelvin",
+"origem":"TERMOLAB — ESTILO ENEM",
+"enunciado":"Um experimento precisa ser realizado a 25 °C. O equipamento apresenta apenas a escala Kelvin. O operador deverá ajustar aproximadamente:",
+"alternativas":["298,15 K","248,15 K","25 K","273,15 K","325 K"],
+"correta":0,
+"explicacao":"K=25+273,15=298,15 K."
+},
+{
+"id":74,
+"nivel":"vestibular",
+"tema":"escalas",
+"origem":"TERMOLAB — ESTILO VESTIBULAR",
+"enunciado":"Uma escala Z possui 50 divisões entre dois estados térmicos que, na escala Celsius, diferem em 100 °C. Uma variação de 30 °C nessa faixa corresponde a:",
+"alternativas":["15 °Z","30 °Z","60 °Z","50 °Z","80 °Z"],
+"correta":0,
+"explicacao":"50/100=0,5. Portanto 30 °C correspondem a 15 divisões Z."
+},
+{
+"id":75,
+"nivel":"vestibular",
+"tema":"conversão",
+"origem":"TERMOLAB — ESTILO ENEM",
+"enunciado":"Um aplicativo meteorológico permite exibir Celsius ou Fahrenheit. Uma temperatura de 10 °C será exibida em Fahrenheit como:",
+"alternativas":["50 °F","42 °F","18 °F","60 °F","32 °F"],
+"correta":0,
+"explicacao":"F=9×10/5+32=18+32=50 °F."
+},
+{
+"id":76,
+"nivel":"vestibular",
+"tema":"termometria",
+"origem":"TERMOLAB — ESTILO VESTIBULAR",
+"enunciado":"Qual conjunto contém apenas exemplos de grandezas que podem ser usadas como propriedades termométricas em instrumentos adequados?",
+"alternativas":["Volume, pressão e resistência elétrica","Massa, quantidade de matéria e tempo","Velocidade, aceleração e força","Carga elétrica, massa e comprimento exclusivamente","Energia cinética e potência apenas"],
+"correta":0,
+"explicacao":"Volume de líquido, pressão/volume de gás e resistência elétrica são exemplos de propriedades termométricas."
+},
+{
+"id":77,
+"nivel":"vestibular",
+"tema":"escalas arbitrárias",
+"origem":"TERMOLAB — ESTILO FUVEST",
+"enunciado":"Uma escala P registra -40 °P no ponto correspondente a 0 °C e 160 °P no ponto correspondente a 100 °C. Qual valor P corresponde a 75 °C?",
+"alternativas":["110 °P","75 °P","120 °P","100 °P","150 °P"],
+"correta":0,
+"explicacao":"A variação é 200 P para 100 °C, ou 2 P/°C. P=-40+2×75=110 °P."
+},
+{
+"id":78,
+"nivel":"vestibular",
+"tema":"variação",
+"origem":"TERMOLAB — ESTILO ENEM",
+"enunciado":"Um alimento é resfriado de 80 °C para 20 °C. Qual é o módulo da variação de temperatura na escala Fahrenheit?",
+"alternativas":["108 °F","60 °F","36 °F","144 °F","180 °F"],
+"correta":0,
+"explicacao":"O módulo da variação é 60 °C. Em Fahrenheit: 60×9/5=108 °F."
+},
+{
+"id":79,
+"nivel":"vestibular",
+"tema":"calibração",
+"origem":"TERMOLAB — ESTILO VESTIBULAR",
+"enunciado":"Um termômetro descalibrado indica 8 °X para 0 °C e 108 °X para 100 °C. Quando a temperatura real é 60 °C, ele indicará:",
+"alternativas":["68 °X","60 °X","108 °X","52 °X","76 °X"],
+"correta":0,
+"explicacao":"O intervalo possui mesmo tamanho de 100 unidades, mas deslocamento +8. Portanto, 60 °C→68 °X."
+},
+{
+"id":80,
+"nivel":"vestibular",
+"tema":"conversão",
+"origem":"TERMOLAB — ESTILO ENEM",
+"enunciado":"Um equipamento internacional registra 310,15 K. Um técnico precisa informar o valor em Celsius e Fahrenheit. Os valores aproximados são:",
+"alternativas":["37 °C e 98,6 °F","37 °C e 69 °F","310 °C e 590 °F","98,6 °C e 37 °F","0 °C e 32 °F"],
+"correta":0,
+"explicacao":"310,15 K correspondem a 37 °C. Em Fahrenheit: F=9×37/5+32=98,6 °F."
+}
+]

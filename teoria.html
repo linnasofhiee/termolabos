@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Aprender | TermoLab OS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Press+Start+2P&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/teoria.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <main class="sistema">
+
+
+        <!-- =====================================
+             HERO
+        ====================================== -->
+
+        <section class="janela">
+
+            <div class="barra-janela">
+
+                <span>
+                    THERMOMETRY_COURSE.EXE
+                </span>
+
+                <a
+                    href="index.html"
+                    class="voltar"
+                >
+                    ← HOME
+                </a>
+
+            </div>
+
+
+            <div class="teoria-hero">
+
+                <div>
+
+                    <p class="mensagem-sistema">
+                        LEARNING SYSTEM_
+                    </p>
+
+                    <h1>
+                        Curso de
+                        <span>Termometria</span>
+                    </h1>
+
+                    <p>
+                        Aprenda desde o conceito de temperatura
+                        até escalas termométricas, termômetros,
+                        conversões, zero absoluto e aplicações
+                        no cotidiano.
+                    </p>
+
+                </div>
+
+
+                <div
+                    class="icone-curso"
+                    aria-hidden="true"
+                >
+
+                    <div class="livro-esquerda"></div>
+
+                    <div class="livro-direita"></div>
+
+                    <div class="livro-centro"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             PROGRESSO
+        ====================================== -->
+
+        <section class="janela">
+
+            <div class="barra-janela">
+
+                <span>
+                    COURSE_PROGRESS
+                </span>
+
+            </div>
+
+
+            <div class="progresso-curso">
+
+                <div>
+
+                    <span>
+                        FASES CONCLUÍDAS
+                    </span>
+
+                    <strong id="fasesConcluidas">
+                        0 / 10
+                    </strong>
+
+                </div>
+
+
+                <div class="barra-curso">
+
+                    <div
+                        class="barra-curso-preenchimento"
+                        id="barraCurso"
+                    ></div>
+
+                </div>
+
+
+                <strong
+                    class="porcentagem-curso"
+                    id="porcentagemCurso"
+                >
+                    0%
+                </strong>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             MAPA DAS FASES
+        ====================================== -->
+
+        <section class="janela">
+
+            <div class="barra-janela">
+
+                <span>
+                    COURSE_MAP
+                </span>
+
+            </div>
+
+
+            <div
+                class="mapa-fases"
+                id="mapaFases"
+            ></div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             CONTEÚDO DA FASE
+        ====================================== -->
+
+        <section
+            class="janela fase-conteudo"
+            id="faseConteudo"
+        >
+
+            <div class="barra-janela">
+
+                <span id="arquivoFase">
+                    LESSON_01.TXT
+                </span>
+
+                <button
+                    type="button"
+                    class="fechar-fase"
+                    id="fecharFase"
+                    aria-label="Fechar fase"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+            <div class="aula">
+
+
+                <!-- CABEÇALHO -->
+
+                <div class="aula-cabecalho">
+
+                    <span
+                        class="fase-indicador"
+                        id="faseIndicador"
+                    >
+                        FASE 01
+                    </span>
+
+                    <p class="mensagem-sistema">
+                        THEORY MODULE_
+                    </p>
+
+                    <h2 id="faseTitulo">
+                        Temperatura
+                    </h2>
+
+                    <p
+                        class="fase-introducao"
+                        id="faseIntroducao"
+                    ></p>
+
+                </div>
+
+
+
+                <!-- CONTEÚDO GERADO PELO JS -->
+
+                <div
+                    class="conteudo-teorico"
+                    id="conteudoTeorico"
+                ></div>
+
+
+
+                <!-- RESUMO -->
+
+                <div class="resumo-fase">
+
+                    <span>
+                        RESUMO DA FASE
+                    </span>
+
+                    <ul id="resumoFase"></ul>
+
+                </div>
+
+
+
+                <!-- MINI CHECK -->
+
+                <div class="check-fase">
+
+                    <p class="mensagem-sistema">
+                        QUICK CHECK_
+                    </p>
+
+                    <h3 id="checkPergunta">
+                        Pergunta
+                    </h3>
+
+                    <div
+                        class="check-alternativas"
+                        id="checkAlternativas"
+                    ></div>
+
+                    <p
+                        id="checkFeedback"
+                        class="check-feedback"
+                    ></p>
+
+                </div>
+
+
+
+                <!-- FINAL -->
+
+                <div class="final-fase">
+
+                    <div>
+
+                        <span>
+                            RECOMPENSA
+                        </span>
+
+                        <strong>
+                            +20 XP
+                        </strong>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        id="concluirFase"
+                        class="botao-retro"
+                    >
+                        CONCLUIR FASE
+                    </button>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <script src="js/session.js"></script>
+    <script src="js/teoria.js"></script>
+
+</body>
+
+</html>

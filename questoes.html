@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Questões | TermoLab OS</title>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Press+Start+2P&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/questoes.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+
+<body>
+
+
+<main class="sistema">
+
+
+    <!-- =====================================
+         HERO
+    ====================================== -->
+
+    <section class="janela">
+
+        <div class="barra-janela">
+
+            <span>
+                QUESTION_DATABASE.EXE
+            </span>
+
+            <a
+                href="index.html"
+                class="voltar"
+            >
+                ← HOME
+            </a>
+
+        </div>
+
+
+        <div class="questoes-hero">
+
+            <div>
+
+                <p class="mensagem-sistema">
+                    PRACTICE SYSTEM_
+                </p>
+
+                <h1>
+
+                    Banco de
+                    <span>Questões</span>
+
+                </h1>
+
+                <p>
+
+                    Treine Termometria com exercícios
+                    separados por dificuldade, questões
+                    contextualizadas e um modo prova
+                    com tentativas controladas.
+
+                </p>
+
+            </div>
+
+
+            <div class="question-symbol">
+
+                <span>?</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         STATUS
+    ====================================== -->
+
+    <section class="janela">
+
+        <div class="barra-janela">
+
+            <span>
+                STUDY_STATISTICS
+            </span>
+
+        </div>
+
+
+        <div class="questoes-status">
+
+            <article>
+
+                <span>
+                    RESPONDIDAS
+                </span>
+
+                <strong id="statRespondidas">
+                    0
+                </strong>
+
+            </article>
+
+
+            <article>
+
+                <span>
+                    ACERTOS
+                </span>
+
+                <strong id="statAcertos">
+                    0
+                </strong>
+
+            </article>
+
+
+            <article>
+
+                <span>
+                    PRECISÃO
+                </span>
+
+                <strong id="statPrecisao">
+                    0%
+                </strong>
+
+            </article>
+
+
+            <article>
+
+                <span>
+                    BANCO
+                </span>
+
+                <strong id="statBanco">
+                    80
+                </strong>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         MODOS
+    ====================================== -->
+
+    <section class="janela">
+
+        <div class="barra-janela">
+
+            <span>
+                SELECT_MODE.EXE
+            </span>
+
+        </div>
+
+
+        <div class="modos-questoes">
+
+            <button
+                type="button"
+                class="modo-btn ativo"
+                id="modoTreino"
+            >
+
+                <span>
+                    TRAINING
+                </span>
+
+                <strong>
+                    BANCO DE QUESTÕES
+                </strong>
+
+                <small>
+                    Escolha dificuldade e pratique livremente.
+                </small>
+
+            </button>
+
+
+            <button
+                type="button"
+                class="modo-btn"
+                id="modoProva"
+            >
+
+                <span>
+                    EXAM
+                </span>
+
+                <strong>
+                    MODO PROVA
+                </strong>
+
+                <small>
+                    10 questões aleatórias por tentativa.
+                </small>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         TREINO
+    ====================================== -->
+
+    <section
+        class="janela"
+        id="areaTreino"
+    >
+
+        <div class="barra-janela">
+
+            <span>
+                TRAINING_MODE
+            </span>
+
+        </div>
+
+
+        <!-- FILTROS -->
+
+        <div class="filtros-questoes">
+
+            <button
+                class="filtro-questao ativo"
+                data-nivel="facil"
+            >
+                FÁCIL
+            </button>
+
+            <button
+                class="filtro-questao"
+                data-nivel="medio"
+            >
+                MÉDIO
+            </button>
+
+            <button
+                class="filtro-questao"
+                data-nivel="dificil"
+            >
+                DIFÍCIL
+            </button>
+
+            <button
+                class="filtro-questao"
+                data-nivel="vestibular"
+                id="vestibulares"
+            >
+                VESTIBULAR
+            </button>
+
+        </div>
+
+
+        <div class="painel-nivel">
+
+            <div>
+
+                <span>
+                    NÍVEL SELECIONADO
+                </span>
+
+                <strong id="nivelSelecionado">
+                    FÁCIL
+                </strong>
+
+            </div>
+
+            <div>
+
+                <span>
+                    QUESTÕES
+                </span>
+
+                <strong id="quantidadeNivel">
+                    20
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <!-- QUESTÃO -->
+
+        <div
+            class="questao-container"
+            id="questaoContainer"
+        >
+
+            <div class="questao-topo">
+
+                <div>
+
+                    <span
+                        class="questao-numero"
+                        id="questaoNumero"
+                    >
+                        QUESTÃO 01 / 20
+                    </span>
+
+                    <span
+                        class="questao-tema"
+                        id="questaoTema"
+                    >
+                        TEMPERATURA
+                    </span>
+
+                </div>
+
+
+                <div
+                    class="questao-origem"
+                    id="questaoOrigem"
+                >
+                    TERMOLAB
+                </div>
+
+            </div>
+
+
+            <h2 id="questaoEnunciado">
+                Carregando questão...
+            </h2>
+
+
+            <div
+                class="alternativas"
+                id="alternativas"
+            ></div>
+
+
+            <div
+                class="resolucao"
+                id="resolucao"
+            >
+
+                <p class="mensagem-sistema">
+                    SOLUTION_
+                </p>
+
+                <strong id="resultadoResposta"></strong>
+
+                <p id="explicacaoResposta"></p>
+
+            </div>
+
+
+            <div class="questao-navegacao">
+
+                <button
+                    type="button"
+                    id="questaoAnterior"
+                    class="botao-secundario-questao"
+                >
+                    ← ANTERIOR
+                </button>
+
+                <button
+                    type="button"
+                    id="proximaQuestao"
+                    class="botao-retro"
+                >
+                    PRÓXIMA →
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         MODO PROVA
+    ====================================== -->
+
+    <section
+        class="janela prova-area"
+        id="areaProva"
+    >
+
+        <div class="barra-janela">
+
+            <span>
+                EXAM_MODE.EXE
+            </span>
+
+        </div>
+
+
+        <!-- INTRO -->
+
+        <div
+            class="prova-intro"
+            id="provaIntro"
+        >
+
+            <p class="mensagem-sistema">
+                EXAM PROTOCOL_
+            </p>
+
+            <h2>
+                Simulado de Termometria
+            </h2>
+
+            <p>
+
+                Cada tentativa seleciona
+                <strong>10 questões aleatórias</strong>
+                do banco. As alternativas também mudam
+                de ordem.
+
+            </p>
+
+
+            <div class="regras-prova">
+
+                <article>
+
+                    <span>
+                        QUESTÕES
+                    </span>
+
+                    <strong>
+                        10
+                    </strong>
+
+                </article>
+
+                <article>
+
+                    <span>
+                        APROVAÇÃO
+                    </span>
+
+                    <strong>
+                        60%
+                    </strong>
+
+                </article>
+
+                <article>
+
+                    <span>
+                        FALHAS
+                    </span>
+
+                    <strong id="tentativasFalhas">
+                        0 / 3
+                    </strong>
+
+                </article>
+
+                <article>
+
+                    <span>
+                        RECOMPENSA
+                    </span>
+
+                    <strong>
+                        +50 XP
+                    </strong>
+
+                </article>
+
+            </div>
+
+
+            <div
+                class="prova-bloqueio"
+                id="provaBloqueio"
+            >
+
+                <span>
+                    SYSTEM LOCKED_
+                </span>
+
+                <h3>
+                    Nova tentativa indisponível
+                </h3>
+
+                <p>
+                    Você atingiu três tentativas
+                    abaixo de 60%.
+                </p>
+
+                <strong id="tempoBloqueio">
+                    15:00
+                </strong>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="botao-retro iniciar-prova"
+                id="iniciarProva"
+            >
+                INICIAR PROVA
+            </button>
+
+        </div>
+
+
+
+        <!-- QUESTÕES DA PROVA -->
+
+        <div
+            class="prova-execucao"
+            id="provaExecucao"
+        >
+
+            <div class="prova-progresso">
+
+                <span id="provaNumero">
+                    QUESTÃO 01 / 10
+                </span>
+
+                <div class="prova-barra">
+
+                    <div
+                        id="provaBarraPreenchimento"
+                    ></div>
+
+                </div>
+
+            </div>
+
+
+            <span
+                class="prova-origem"
+                id="provaOrigem"
+            >
+                TERMOLAB
+            </span>
+
+
+            <h2 id="provaEnunciado">
+                Questão
+            </h2>
+
+
+            <div
+                class="alternativas"
+                id="provaAlternativas"
+            ></div>
+
+
+            <button
+                type="button"
+                class="botao-retro prova-avancar"
+                id="provaAvancar"
+                disabled
+            >
+                PRÓXIMA QUESTÃO
+            </button>
+
+        </div>
+
+
+
+        <!-- RESULTADO -->
+
+        <div
+            class="resultado-prova"
+            id="resultadoProva"
+        >
+
+            <p class="mensagem-sistema">
+                EXAM RESULT_
+            </p>
+
+
+            <span
+                class="resultado-status"
+                id="resultadoStatus"
+            >
+                APROVADO
+            </span>
+
+
+            <strong
+                class="resultado-nota"
+                id="resultadoNota"
+            >
+                80%
+            </strong>
+
+
+            <p id="resultadoTexto"></p>
+
+
+            <div class="resultado-grid">
+
+                <article>
+
+                    <span>
+                        ACERTOS
+                    </span>
+
+                    <strong id="resultadoAcertos">
+                        0 / 10
+                    </strong>
+
+                </article>
+
+                <article>
+
+                    <span>
+                        XP
+                    </span>
+
+                    <strong id="resultadoXP">
+                        +0
+                    </strong>
+
+                </article>
+
+                <article>
+
+                    <span>
+                        FALHAS
+                    </span>
+
+                    <strong id="resultadoFalhas">
+                        0 / 3
+                    </strong>
+
+                </article>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="botao-retro"
+                id="novaTentativa"
+            >
+                NOVA TENTATIVA
+            </button>
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+<script src="js/session.js"></script>
+<script src="js/questoes.js"></script>
+
+</body>
+
+</html>

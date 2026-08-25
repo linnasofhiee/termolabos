@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Perfil | TermoLab OS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Press+Start+2P&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/perfil.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+
+<body>
+
+
+    <main class="sistema">
+
+
+        <!-- HERO -->
+
+        <section class="janela">
+
+
+            <div class="barra-janela">
+
+                <span>
+                    USER_PROFILE.EXE
+                </span>
+
+                <a
+                    href="index.html"
+                    class="voltar"
+                >
+                    ← HOME
+                </a>
+
+            </div>
+
+
+            <div class="perfil-hero">
+
+
+                <div>
+
+                    <p class="mensagem-sistema">
+                        USER DATABASE_
+                    </p>
+
+                    <h1>
+                        Perfil do
+                        <span>Estudante</span>
+                    </h1>
+
+                    <p>
+                        Acompanhe seu progresso,
+                        personalize seu personagem
+                        e gerencie sua conta local.
+                    </p>
+
+                </div>
+
+
+                <div class="perfil-status-online">
+
+                    <span class="status-ponto"></span>
+
+                    <span>
+                        USER ONLINE
+                    </span>
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- PERFIL -->
+
+        <section class="janela">
+
+
+            <div class="barra-janela">
+
+                <span>
+                    PLAYER_INFO.DAT
+                </span>
+
+            </div>
+
+
+            <div class="perfil-principal">
+
+
+                <!-- PERSONAGEM -->
+
+                <div class="perfil-personagem-area">
+
+
+                    <span class="perfil-label">
+                        PLAYER
+                    </span>
+
+
+                    <div
+                        class="personagem"
+                        id="personagemPerfil"
+                    >
+
+
+                        <div
+                            id="perfilCabeloTras"
+                            class="
+                                cabelo-tras
+                                cabelo-tras-curto
+                            "
+                        ></div>
+
+
+                        <div class="personagem-corpo">
+
+                            <div class="detalhe-roupa">
+
+                                <span></span>
+                                <span></span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="personagem-pescoco"></div>
+
+
+                        <div class="personagem-cabeca">
+
+                            <span
+                                class="olho olho-1"
+                            ></span>
+
+                            <span
+                                class="olho olho-2"
+                            ></span>
+
+                            <span class="boca"></span>
+
+                        </div>
+
+
+                        <div
+                            id="perfilCabeloFrente"
+                            class="
+                                cabelo-frente
+                                cabelo-frente-curto
+                            "
+                        ></div>
+
+
+                    </div>
+
+
+                    <h2 id="nomePerfil">
+                        PLAYER
+                    </h2>
+
+
+                    <span class="perfil-id">
+                        LOCAL STUDENT
+                    </span>
+
+
+                </div>
+
+
+
+                <!-- DADOS -->
+
+                <div class="perfil-dados">
+
+
+                    <p class="mensagem-sistema">
+                        STUDENT STATUS_
+                    </p>
+
+
+                    <h2 id="saudacaoPerfil">
+                        Bem-vindo!
+                    </h2>
+
+
+
+                    <div class="perfil-estatisticas">
+
+
+                        <article>
+
+                            <span>
+                                NÍVEL
+                            </span>
+
+                            <strong id="perfilNivel">
+                                01
+                            </strong>
+
+                        </article>
+
+
+
+                        <article>
+
+                            <span>
+                                XP
+                            </span>
+
+                            <strong id="perfilXP">
+                                0 / 100
+                            </strong>
+
+                        </article>
+
+
+
+                        <article>
+
+                            <span>
+                                FASES
+                            </span>
+
+                            <strong id="perfilFases">
+                                0 / 10
+                            </strong>
+
+                        </article>
+
+
+
+                        <article>
+
+                            <span>
+                                PRECISÃO
+                            </span>
+
+                            <strong id="perfilPrecisao">
+                                0%
+                            </strong>
+
+                        </article>
+
+
+                    </div>
+
+
+
+                    <div class="perfil-xp-area">
+
+
+                        <div class="perfil-xp-topo">
+
+                            <span>
+                                PROGRESSO DO NÍVEL
+                            </span>
+
+                            <strong id="perfilXpTexto">
+                                0 / 100 XP
+                            </strong>
+
+                        </div>
+
+
+                        <div class="perfil-xp-barra">
+
+                            <div
+                                class="perfil-xp-preenchimento"
+                                id="perfilXpBarra"
+                            ></div>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- DESEMPENHO -->
+
+        <section class="janela">
+
+
+            <div class="barra-janela">
+
+                <span>
+                    STUDY_PROGRESS.DAT
+                </span>
+
+            </div>
+
+
+            <div class="desempenho-grid">
+
+
+                <article class="desempenho-card">
+
+                    <span class="desempenho-codigo">
+                        COURSE
+                    </span>
+
+                    <strong id="desempenhoCurso">
+                        0%
+                    </strong>
+
+                    <p>
+                        Curso de Termometria concluído
+                    </p>
+
+                </article>
+
+
+
+                <article class="desempenho-card">
+
+                    <span class="desempenho-codigo">
+                        QUESTIONS
+                    </span>
+
+                    <strong id="desempenhoQuestoes">
+                        0
+                    </strong>
+
+                    <p>
+                        Questões respondidas
+                    </p>
+
+                </article>
+
+
+
+                <article class="desempenho-card">
+
+                    <span class="desempenho-codigo">
+                        CORRECT
+                    </span>
+
+                    <strong id="desempenhoAcertos">
+                        0
+                    </strong>
+
+                    <p>
+                        Respostas corretas
+                    </p>
+
+                </article>
+
+
+
+                <article class="desempenho-card">
+
+                    <span class="desempenho-codigo">
+                        CONVERT
+                    </span>
+
+                    <strong id="desempenhoConversoes">
+                        0 / 6
+                    </strong>
+
+                    <p>
+                        Treinos de conversão
+                    </p>
+
+                </article>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- EDITOR -->
+
+        <section class="janela">
+
+
+            <div class="barra-janela">
+
+                <span>
+                    CHARACTER_EDITOR.EXE
+                </span>
+
+            </div>
+
+
+            <div class="editor-personagem">
+
+
+                <div class="editor-cabecalho">
+
+
+                    <p class="mensagem-sistema">
+                        CUSTOMIZE PLAYER_
+                    </p>
+
+
+                    <h2>
+                        Editar personagem
+                    </h2>
+
+
+                    <p>
+                        Altere seu nome e aparência.
+                        As mudanças ficam salvas
+                        neste dispositivo.
+                    </p>
+
+
+                </div>
+
+
+
+                <div class="editor-grid">
+
+
+                    <!-- NOME -->
+
+                    <div class="editor-grupo">
+
+                        <label for="editarNome">
+                            NOME
+                        </label>
+
+                        <input
+                            id="editarNome"
+                            type="text"
+                            maxlength="25"
+                        >
+
+                    </div>
+
+
+
+                    <!-- PELE -->
+
+                    <div class="editor-grupo">
+
+                        <span class="editor-label">
+                            TOM DE PELE
+                        </span>
+
+
+                        <div class="opcoes-perfil">
+
+                            <button
+                                type="button"
+                                class="perfil-pele"
+                                data-pele="#f4dbc9"
+                                style="--pele:#f4dbc9"
+                            ></button>
+
+                            <button
+                                type="button"
+                                class="perfil-pele"
+                                data-pele="#e7bd9c"
+                                style="--pele:#e7bd9c"
+                            ></button>
+
+                            <button
+                                type="button"
+                                class="perfil-pele"
+                                data-pele="#c98e68"
+                                style="--pele:#c98e68"
+                            ></button>
+
+                            <button
+                                type="button"
+                                class="perfil-pele"
+                                data-pele="#966247"
+                                style="--pele:#966247"
+                            ></button>
+
+                            <button
+                                type="button"
+                                class="perfil-pele"
+                                data-pele="#653f32"
+                                style="--pele:#653f32"
+                            ></button>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- COR -->
+
+                    <div class="editor-grupo">
+
+                        <span class="editor-label">
+                            COR DO PERSONAGEM
+                        </span>
+
+
+                        <div class="opcoes-perfil">
+
+                            <button
+                                type="button"
+                                class="perfil-cor"
+                                data-cor="#6c55ff"
+                                style="--cor:#6c55ff"
+                            ></button>
+
+                            <button
+                                type="button"
+                                class="perfil-cor"
+                                data-cor="#65bfff"
+                                style="--cor:#65bfff"
+                            ></button>
+
+                            <button
+                                type="button"
+                                class="perfil-cor"
+                                data-cor="#d35cff"
+                                style="--cor:#d35cff"
+                            ></button>
+
+                            <button
+                                type="button"
+                                class="perfil-cor"
+                                data-cor="#ff6c9d"
+                                style="--cor:#ff6c9d"
+                            ></button>
+
+                            <button
+                                type="button"
+                                class="perfil-cor"
+                                data-cor="#58c7a5"
+                                style="--cor:#58c7a5"
+                            ></button>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- CABELO -->
+
+                    <div class="editor-grupo">
+
+                        <span class="editor-label">
+                            CABELO
+                        </span>
+
+
+                        <div class="editor-cabelos">
+
+                            <button
+                                type="button"
+                                class="perfil-cabelo"
+                                data-cabelo="curto"
+                            >
+                                CURTO
+                            </button>
+
+                            <button
+                                type="button"
+                                class="perfil-cabelo"
+                                data-cabelo="medio"
+                            >
+                                MÉDIO
+                            </button>
+
+                            <button
+                                type="button"
+                                class="perfil-cabelo"
+                                data-cabelo="longo"
+                            >
+                                LONGO
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+
+                <button
+                    type="button"
+                    id="salvarPersonagem"
+                    class="botao-retro"
+                >
+                    SALVAR ALTERAÇÕES
+                </button>
+
+
+                <p
+                    id="feedbackPerfil"
+                    class="feedback-perfil"
+                ></p>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- CONTA -->
+
+        <section class="janela">
+
+
+            <div class="barra-janela">
+
+                <span>
+                    ACCOUNT_SETTINGS.EXE
+                </span>
+
+            </div>
+
+
+            <div class="config-conta">
+
+
+                <div class="config-conta-intro">
+
+                    <p class="mensagem-sistema">
+                        USER SETTINGS_
+                    </p>
+
+                    <h2>
+                        Gerenciar conta
+                    </h2>
+
+                    <p>
+                        Seu perfil e progresso ficam
+                        armazenados localmente neste
+                        navegador.
+                    </p>
+
+                </div>
+
+
+
+                <div class="acoes-conta">
+
+
+                    <!-- SAIR -->
+
+                    <article class="acao-conta">
+
+
+                        <div>
+
+                            <span class="acao-codigo">
+                                SESSION
+                            </span>
+
+                            <h3>
+                                Sair da conta
+                            </h3>
+
+                            <p>
+                                Encerra a sessão atual,
+                                mas mantém perfil,
+                                XP e progresso.
+                            </p>
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            id="sairConta"
+                            class="botao-conta"
+                        >
+                            SAIR
+                        </button>
+
+
+                    </article>
+
+
+
+                    <!-- NOVA -->
+
+                    <article class="acao-conta">
+
+
+                        <div>
+
+                            <span class="acao-codigo">
+                                NEW USER
+                            </span>
+
+                            <h3>
+                                Criar nova conta
+                            </h3>
+
+                            <p>
+                                Inicia um perfil novo
+                                neste navegador.
+                            </p>
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            id="novaConta"
+                            class="botao-conta"
+                        >
+                            NOVA CONTA
+                        </button>
+
+
+                    </article>
+
+
+
+                    <!-- APAGAR -->
+
+                    <article class="acao-conta perigo">
+
+
+                        <div>
+
+                            <span class="acao-codigo">
+                                DELETE USER
+                            </span>
+
+                            <h3>
+                                Apagar conta
+                            </h3>
+
+                            <p>
+                                Apaga perfil, XP,
+                                curso, questões,
+                                conversões e simulados.
+                            </p>
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            id="apagarConta"
+                            class="botao-perigo"
+                        >
+                            APAGAR
+                        </button>
+
+
+                    </article>
+
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- MODAL -->
+
+        <div
+            class="modal-conta"
+            id="modalConta"
+        >
+
+
+            <div class="modal-conta-box">
+
+
+                <div class="barra-janela">
+
+                    <span>
+                        CONFIRM_ACTION.EXE
+                    </span>
+
+                </div>
+
+
+                <div class="modal-conta-conteudo">
+
+
+                    <p class="mensagem-sistema">
+                        WARNING_
+                    </p>
+
+
+                    <h2 id="modalTitulo">
+                        Confirmar ação
+                    </h2>
+
+
+                    <p id="modalTexto">
+                        Tem certeza?
+                    </p>
+
+
+                    <div class="modal-acoes">
+
+
+                        <button
+                            type="button"
+                            id="cancelarModal"
+                            class="botao-secundario-perfil"
+                        >
+                            CANCELAR
+                        </button>
+
+
+                        <button
+                            type="button"
+                            id="confirmarModal"
+                            class="botao-perigo"
+                        >
+                            CONFIRMAR
+                        </button>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </main>
+
+
+    <script src="js/session.js"></script>
+    <script src="js/perfil.js"></script>
+
+
+</body>
+
+</html>

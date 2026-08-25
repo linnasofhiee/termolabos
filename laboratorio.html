@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Laboratório Hg | TermoLab OS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Press+Start+2P&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/laboratorio.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <main class="sistema">
+
+
+        <!-- =====================================
+             HERO
+        ====================================== -->
+
+        <section class="janela">
+
+            <div class="barra-janela">
+
+                <span>
+                    MERCURY_LAB.EXE
+                </span>
+
+                <a
+                    href="index.html"
+                    class="voltar"
+                >
+                    ← HOME
+                </a>
+
+            </div>
+
+
+            <div class="lab-hero">
+
+                <div>
+
+                    <p class="mensagem-sistema">
+                        VIRTUAL THERMOMETRY LAB_
+                    </p>
+
+                    <h1>
+                        Laboratório de
+                        <span>Mercúrio</span>
+                    </h1>
+
+                    <p>
+                        Explore virtualmente o funcionamento
+                        de um termômetro de mercúrio, observe
+                        a coluna capilar e compare as escalas
+                        Celsius, Fahrenheit e Kelvin.
+                    </p>
+
+                </div>
+
+
+                <div
+                    class="hero-hg"
+                    aria-hidden="true"
+                >
+
+                    <span>
+                        Hg
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SEGURANÇA
+        ====================================== -->
+
+        <section class="janela">
+
+            <div class="barra-janela">
+
+                <span>
+                    SAFETY_INFO.TXT
+                </span>
+
+            </div>
+
+
+            <div class="aviso-hg">
+
+                <strong>
+                    SIMULAÇÃO VIRTUAL
+                </strong>
+
+                <p>
+                    O mercúrio aparece neste projeto apenas
+                    como referência histórica e científica.
+                    Mercúrio metálico e seus vapores são tóxicos
+                    e não devem ser manipulados como experimento escolar.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SIMULADOR
+        ====================================== -->
+
+        <section class="janela">
+
+            <div class="barra-janela">
+
+                <span>
+                    HG_THERMOMETER_SIMULATOR
+                </span>
+
+            </div>
+
+
+            <div class="simulador-hg">
+
+
+                <!-- ÁTOMOS -->
+
+                <div class="painel-atomos">
+
+                    <span class="titulo-pequeno">
+                        MODELO MICROSCÓPICO — Hg
+                    </span>
+
+
+                    <div
+                        class="caixa-atomos"
+                        id="caixaAtomos"
+                    >
+
+                        <span class="atomo-hg a1">Hg</span>
+                        <span class="atomo-hg a2">Hg</span>
+                        <span class="atomo-hg a3">Hg</span>
+                        <span class="atomo-hg a4">Hg</span>
+                        <span class="atomo-hg a5">Hg</span>
+                        <span class="atomo-hg a6">Hg</span>
+                        <span class="atomo-hg a7">Hg</span>
+                        <span class="atomo-hg a8">Hg</span>
+                        <span class="atomo-hg a9">Hg</span>
+
+                    </div>
+
+
+                    <p
+                        class="estado-hg"
+                        id="estadoHg"
+                    >
+                        AGITAÇÃO MODERADA
+                    </p>
+
+                </div>
+
+
+                <!-- TERMÔMETRO -->
+
+                <div class="painel-termometro-hg">
+
+                    <span class="titulo-pequeno">
+                        TERMÔMETRO DE MERCÚRIO
+                    </span>
+
+
+                    <div class="termometro-hg">
+
+                        <div class="escala-hg">
+
+                            <span>100</span>
+                            <span>75</span>
+                            <span>50</span>
+                            <span>25</span>
+                            <span>0</span>
+                            <span>-25</span>
+                            <span>-50</span>
+
+                        </div>
+
+
+                        <div class="corpo-termometro-hg">
+
+                            <div class="tubo-hg">
+
+                                <div
+                                    class="coluna-hg"
+                                    id="colunaHg"
+                                ></div>
+
+                            </div>
+
+
+                            <div class="bulbo-hg">
+
+                                <div class="mercurio-bulbo"></div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTROLE -->
+
+            <div class="controle-temperatura-hg">
+
+                <div class="temperatura-central">
+
+                    <strong id="temperaturaHg">
+                        25
+                    </strong>
+
+                    <span>
+                        °C
+                    </span>
+
+                </div>
+
+
+                <div class="slider-hg-area">
+
+                    <span>
+                        -50 °C
+                    </span>
+
+                    <input
+                        type="range"
+                        id="sliderHg"
+                        min="-50"
+                        max="100"
+                        value="25"
+                        step="0.5"
+                    >
+
+                    <span>
+                        100 °C
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             ESCALAS
+        ====================================== -->
+
+        <section class="janela">
+
+            <div class="barra-janela">
+
+                <span>
+                    SCALE_MONITOR
+                </span>
+
+            </div>
+
+
+            <div class="escalas-hg">
+
+                <article>
+
+                    <span>
+                        °C
+                    </span>
+
+                    <strong id="valorCelsius">
+                        25 °C
+                    </strong>
+
+                    <p>
+                        Celsius
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <span>
+                        K
+                    </span>
+
+                    <strong id="valorKelvin">
+                        298,15 K
+                    </strong>
+
+                    <p>
+                        Kelvin
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <span>
+                        °F
+                    </span>
+
+                    <strong id="valorFahrenheit">
+                        77 °F
+                    </strong>
+
+                    <p>
+                        Fahrenheit
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             ANÁLISE
+        ====================================== -->
+
+        <section class="janela">
+
+            <div class="barra-janela">
+
+                <span>
+                    SIMULATION_ANALYSIS.TXT
+                </span>
+
+            </div>
+
+
+            <div class="analise-hg">
+
+                <p class="mensagem-sistema">
+                    OBSERVATION_
+                </p>
+
+                <h2 id="tituloAnaliseHg">
+                    Temperatura moderada
+                </h2>
+
+                <p id="textoAnaliseHg">
+
+                    Em uma representação didática simples,
+                    o aumento da temperatura está associado
+                    ao aumento da agitação térmica dos átomos.
+
+                </p>
+
+
+                <div class="explicacao-expansao">
+
+                    <span>
+                        POR QUE A COLUNA SOBE?
+                    </span>
+
+                    <p>
+                        Quando a temperatura do mercúrio aumenta,
+                        seu volume varia. Como o líquido está
+                        confinado em um tubo capilar estreito,
+                        essa variação aparece como mudança
+                        perceptível na altura da coluna.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             REFERÊNCIAS DO COTIDIANO
+        ====================================== -->
+
+        <section class="janela">
+
+            <div class="barra-janela">
+
+                <span>
+                    REAL_WORLD_PRESETS.EXE
+                </span>
+
+            </div>
+
+
+            <div class="preset-cabecalho">
+
+                <p class="mensagem-sistema">
+                    SELECT TEMPERATURE_
+                </p>
+
+                <h2>
+                    Referências do cotidiano
+                </h2>
+
+                <p>
+                    Compare temperaturas conhecidas e observe
+                    como o termômetro, as escalas e a agitação
+                    térmica respondem em cada situação.
+                </p>
+
+            </div>
+
+
+            <div class="presets-hg">
+
+
+                <!-- GELO -->
+
+                <button
+                    type="button"
+                    class="preset-hg"
+                    data-temp="0"
+                    data-titulo="Fusão do gelo"
+                    data-descricao="Em condições de referência, 0 °C corresponde aproximadamente à temperatura de fusão da água. É um dos pontos tradicionalmente utilizados para comparar escalas termométricas."
+                >
+
+                    <div class="preset-icone icone-gelo">
+
+                        <span></span>
+
+                    </div>
+
+                    <strong>
+                        GELO
+                    </strong>
+
+                    <span class="preset-temp">
+                        0 °C
+                    </span>
+
+                    <small>
+                        ponto de fusão
+                    </small>
+
+                </button>
+
+
+                <!-- AMBIENTE -->
+
+                <button
+                    type="button"
+                    class="preset-hg"
+                    data-temp="25"
+                    data-titulo="Temperatura ambiente"
+                    data-descricao="25 °C é um valor frequentemente utilizado como referência aproximada para um ambiente. A temperatura real de um local pode variar bastante."
+                >
+
+                    <div class="preset-icone icone-ambiente">
+
+                        <span></span>
+
+                    </div>
+
+                    <strong>
+                        AMBIENTE
+                    </strong>
+
+                    <span class="preset-temp">
+                        25 °C
+                    </span>
+
+                    <small>
+                        referência aproximada
+                    </small>
+
+                </button>
+
+
+                <!-- CORPO -->
+
+                <button
+                    type="button"
+                    class="preset-hg"
+                    data-temp="36.5"
+                    data-titulo="Temperatura corporal"
+                    data-descricao="36,5 °C é uma referência didática comum para a temperatura corporal humana. Na prática, a temperatura varia entre pessoas, horários e métodos de medição."
+                >
+
+                    <div class="preset-icone icone-corpo">
+
+                        <span class="cabeca"></span>
+                        <span class="corpo"></span>
+
+                    </div>
+
+                    <strong>
+                        CORPO HUMANO
+                    </strong>
+
+                    <span class="preset-temp">
+                        36,5 °C
+                    </span>
+
+                    <small>
+                        valor de referência
+                    </small>
+
+                </button>
+
+
+                <!-- FEBRE -->
+
+                <button
+                    type="button"
+                    class="preset-hg"
+                    data-temp="39"
+                    data-titulo="Temperatura elevada"
+                    data-descricao="39 °C representa uma temperatura corporal elevada. Aqui ela é utilizada apenas como referência didática para observar como pequenas mudanças de temperatura alteram a coluna termométrica."
+                >
+
+                    <div class="preset-icone icone-febre">
+
+                        <span></span>
+
+                    </div>
+
+                    <strong>
+                        FEBRE
+                    </strong>
+
+                    <span class="preset-temp">
+                        39 °C
+                    </span>
+
+                    <small>
+                        temperatura elevada
+                    </small>
+
+                </button>
+
+
+                <!-- EBULIÇÃO -->
+
+                <button
+                    type="button"
+                    class="preset-hg"
+                    data-temp="100"
+                    data-titulo="Ebulição da água"
+                    data-descricao="100 °C é o valor aproximado da temperatura de ebulição da água sob pressão atmosférica padrão. Esse valor muda quando a pressão muda."
+                >
+
+                    <div class="preset-icone icone-ebulicao">
+
+                        <span class="bolha b1"></span>
+                        <span class="bolha b2"></span>
+                        <span class="bolha b3"></span>
+
+                    </div>
+
+                    <strong>
+                        EBULIÇÃO
+                    </strong>
+
+                    <span class="preset-temp">
+                        100 °C
+                    </span>
+
+                    <small>
+                        pressão padrão
+                    </small>
+
+                </button>
+
+            </div>
+
+
+            <!-- DETALHE DA REFERÊNCIA -->
+
+            <div
+                class="preset-detalhe"
+                id="presetDetalhe"
+            >
+
+                <div class="preset-detalhe-topo">
+
+                    <span class="preset-detalhe-codigo">
+                        REFERENCE_INFO_
+                    </span>
+
+                    <strong id="presetDetalheTemperatura">
+                        25 °C
+                    </strong>
+
+                </div>
+
+
+                <h3 id="presetDetalheTitulo">
+                    Temperatura ambiente
+                </h3>
+
+
+                <p id="presetDetalheTexto">
+
+                    25 °C é um valor frequentemente utilizado
+                    como referência aproximada para um ambiente.
+
+                </p>
+
+
+                <div class="preset-equivalencias">
+
+                    <div>
+
+                        <span>
+                            CELSIUS
+                        </span>
+
+                        <strong id="presetC">
+                            25 °C
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            FAHRENHEIT
+                        </span>
+
+                        <strong id="presetF">
+                            77 °F
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            KELVIN
+                        </span>
+
+                        <strong id="presetK">
+                            298,15 K
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             MODELO DIDÁTICO
+        ====================================== -->
+
+        <section class="janela">
+
+            <div class="barra-janela">
+
+                <span>
+                    MODEL_INFORMATION.TXT
+                </span>
+
+            </div>
+
+
+            <div class="modelo-didatico">
+
+
+                <div class="modelo-intro">
+
+                    <p class="mensagem-sistema">
+                        ABOUT THE SIMULATION_
+                    </p>
+
+                    <h2>
+                        Como interpretar este modelo?
+                    </h2>
+
+                    <p>
+                        A simulação foi criada para ajudar
+                        a visualizar relações importantes
+                        da Termometria. Ela não representa
+                        em escala real a dinâmica microscópica
+                        do mercúrio.
+                    </p>
+
+                </div>
+
+
+                <div class="modelo-grid">
+
+
+                    <!-- MOSTRA -->
+
+                    <article class="modelo-card">
+
+                        <span class="modelo-numero">
+                            01
+                        </span>
+
+                        <h3>
+                            O que o modelo mostra
+                        </h3>
+
+                        <ul>
+
+                            <li>
+                                A mesma temperatura pode ser
+                                representada em Celsius,
+                                Fahrenheit e Kelvin.
+                            </li>
+
+                            <li>
+                                A altura da coluna varia quando
+                                a temperatura do termômetro muda.
+                            </li>
+
+                            <li>
+                                O aumento da temperatura pode ser
+                                associado qualitativamente a maior
+                                agitação térmica microscópica.
+                            </li>
+
+                            <li>
+                                O líquido representado é o
+                                mercúrio metálico, de símbolo Hg.
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+
+                    <!-- SIMPLIFICA -->
+
+                    <article class="modelo-card">
+
+                        <span class="modelo-numero">
+                            02
+                        </span>
+
+                        <h3>
+                            O que foi simplificado
+                        </h3>
+
+                        <ul>
+
+                            <li>
+                                Os círculos Hg não possuem o tamanho
+                                ou a distância relativa real entre átomos.
+                            </li>
+
+                            <li>
+                                A velocidade dos símbolos é aumentada
+                                visualmente para facilitar a observação.
+                            </li>
+
+                            <li>
+                                A expansão do mercúrio não é reproduzida
+                                com escala física exata.
+                            </li>
+
+                            <li>
+                                O comportamento da coluna é uma
+                                representação didática idealizada.
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+
+                    <!-- Hg -->
+
+                    <article class="modelo-card">
+
+                        <span class="modelo-numero">
+                            03
+                        </span>
+
+                        <h3>
+                            Por que aparece “Hg”?
+                        </h3>
+
+                        <p>
+                            Hg é o símbolo químico do mercúrio.
+                            Como o mercúrio metálico é um elemento,
+                            a representação microscópica desta página
+                            utiliza átomos de Hg, e não moléculas
+                            de mercúrio.
+                        </p>
+
+                    </article>
+
+
+                    <!-- SEGURANÇA -->
+
+                    <article class="modelo-card modelo-seguranca">
+
+                        <span class="modelo-numero">
+                            04
+                        </span>
+
+                        <h3>
+                            Segurança
+                        </h3>
+
+                        <p>
+                            Esta experiência é exclusivamente virtual.
+                            Mercúrio metálico e seus vapores são tóxicos.
+                            O TermoLab não propõe a abertura, quebra
+                            ou manipulação de termômetros de mercúrio.
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <!-- FLUXO -->
+
+                <div class="fluxo-hg">
+
+                    <span class="fluxo-titulo">
+                        O QUE A SIMULAÇÃO REPRESENTA
+                    </span>
+
+
+                    <div class="fluxo-passos">
+
+
+                        <div>
+
+                            <span class="fluxo-numero">
+                                1
+                            </span>
+
+                            <strong>
+                                Temperatura aumenta
+                            </strong>
+
+                        </div>
+
+
+                        <span class="fluxo-seta">
+                            →
+                        </span>
+
+
+                        <div>
+
+                            <span class="fluxo-numero">
+                                2
+                            </span>
+
+                            <strong>
+                                Agitação térmica aumenta
+                            </strong>
+
+                        </div>
+
+
+                        <span class="fluxo-seta">
+                            →
+                        </span>
+
+
+                        <div>
+
+                            <span class="fluxo-numero">
+                                3
+                            </span>
+
+                            <strong>
+                                Volume do Hg varia
+                            </strong>
+
+                        </div>
+
+
+                        <span class="fluxo-seta">
+                            →
+                        </span>
+
+
+                        <div>
+
+                            <span class="fluxo-numero">
+                                4
+                            </span>
+
+                            <strong>
+                                Altura da coluna varia
+                            </strong>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <script src="js/session.js"></script>
+    <script src="js/laboratorio.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1612 @@
+/* =========================================
+   TERMOLAB OS
+   CONVERSOR 4.0
+========================================= */
+
+.conversor-hero{
+
+    min-height:360px;
+    padding:52px;
+
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto;
+    align-items:center;
+
+    gap:60px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(116,201,255,.18),
+            rgba(108,85,255,.16)
+        );
+}
+
+.conversor-hero h1{
+
+    margin-bottom:20px;
+
+    color:var(--azul-escuro);
+
+    font-size:clamp(42px,6vw,72px);
+    line-height:1.05;
+    letter-spacing:-3px;
+}
+
+.conversor-hero h1 span{
+
+    display:block;
+    color:var(--roxo);
+}
+
+.conversor-hero > div:first-child > p:last-child{
+
+    max-width:720px;
+
+    color:#596078;
+
+    line-height:1.75;
+}
+
+
+/* =========================================
+   ÍCONE
+========================================= */
+
+.icone-conversor{
+
+    width:230px;
+    min-height:120px;
+
+    padding:20px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    gap:14px;
+
+    background:white;
+
+    border:4px solid var(--borda);
+
+    box-shadow:
+        8px 8px 0 var(--borda);
+}
+
+.icone-conversor span{
+
+    font-family:'Press Start 2P',monospace;
+}
+
+.escala-c,
+.escala-x{
+
+    width:55px;
+    height:55px;
+
+    display:grid;
+    place-items:center;
+
+    border:2px solid var(--borda);
+}
+
+.escala-c{
+
+    background:#e8f5ff;
+    color:#236ca1;
+}
+
+.escala-x{
+
+    background:#ece9ff;
+    color:var(--roxo);
+}
+
+.seta-conversor{
+
+    color:var(--azul-escuro);
+}
+
+
+/* =========================================
+   TÍTULOS GERAIS
+========================================= */
+
+.conversor-principal,
+.formula-area,
+.origem-formulas,
+.metodos-conversao,
+.passo-area,
+.comparador-area,
+.referencias-cotidiano,
+.treino-conversao,
+.criador-escala{
+
+    padding:40px;
+}
+
+.conversor-cabecalho h2,
+.formula-area h2,
+.origem-formulas h2,
+.metodos-conversao h2,
+.passo-area h2,
+.comparador-area h2,
+.referencias-cotidiano h2,
+.treino-conversao h2,
+.criador-escala h2{
+
+    margin-bottom:12px;
+
+    color:var(--azul-escuro);
+
+    font-size:30px;
+}
+
+.conversor-cabecalho > p:last-child,
+.origem-introducao,
+.comparador-area > p,
+.treino-topo > div:first-child > p:last-child,
+.criador-intro p{
+
+    color:#5c6479;
+
+    line-height:1.7;
+}
+
+
+/* =========================================
+   CONVERSOR
+========================================= */
+
+.conversor-cabecalho{
+
+    margin-bottom:30px;
+}
+
+.conversor-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        1fr .8fr 1fr;
+
+    gap:18px;
+}
+
+.campo-conversor{
+
+    display:flex;
+    flex-direction:column;
+
+    gap:9px;
+}
+
+.campo-conversor label,
+.campo-x label{
+
+    color:#687087;
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:6px;
+}
+
+.campo-conversor select,
+.campo-conversor input{
+
+    width:100%;
+    min-height:55px;
+
+    padding:12px;
+
+    background:white;
+
+    color:var(--azul-escuro);
+
+    border:2px solid var(--borda);
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:15px;
+}
+
+.campo-conversor select:focus,
+.campo-conversor input:focus,
+.campo-x input:focus{
+
+    outline:
+        3px solid rgba(108,85,255,.2);
+
+    border-color:var(--roxo);
+}
+
+.botao-converter{
+
+    margin-top:24px;
+}
+
+
+/* =========================================
+   RESULTADO
+========================================= */
+
+.resultado-conversao{
+
+    margin-top:30px;
+
+    padding:28px;
+
+    background:#ece9ff;
+
+    border:2px solid var(--borda);
+
+    box-shadow:
+        4px 4px 0 var(--borda);
+}
+
+.resultado-label{
+
+    display:block;
+
+    margin-bottom:18px;
+
+    color:var(--roxo);
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:7px;
+}
+
+.resultado-equacao{
+
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+
+    gap:18px;
+
+    color:var(--azul-escuro);
+
+    font-size:25px;
+}
+
+.resultado-equacao strong{
+
+    color:var(--roxo);
+
+    font-size:34px;
+}
+
+.erro-conversao,
+.erro-x{
+
+    min-height:25px;
+
+    margin-top:15px;
+
+    color:#a63350;
+
+    font-weight:600;
+}
+
+
+/* =========================================
+   CRIADOR DA ESCALA X
+========================================= */
+
+.criador-escala{
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(237,234,255,.45),
+            rgba(226,245,255,.4)
+        );
+}
+
+.criador-intro{
+
+    display:flex;
+
+    justify-content:space-between;
+    align-items:flex-start;
+
+    gap:30px;
+}
+
+.criador-intro > div:first-child{
+
+    max-width:750px;
+}
+
+.badge-x{
+
+    width:100px;
+    height:100px;
+
+    flex-shrink:0;
+
+    display:grid;
+    place-items:center;
+
+    background:var(--azul-escuro);
+
+    color:white;
+
+    border:3px solid var(--borda);
+
+    box-shadow:
+        5px 5px 0 var(--borda);
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:22px;
+}
+
+
+/* EXPLICAÇÃO */
+
+.explicacao-x{
+
+    margin:30px 0;
+
+    padding:24px;
+
+    background:white;
+
+    border:2px solid var(--borda);
+
+    border-left:6px solid var(--roxo);
+}
+
+.explicacao-x > span{
+
+    display:block;
+
+    margin-bottom:14px;
+
+    color:var(--roxo);
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:6px;
+}
+
+.explicacao-x p{
+
+    color:#596078;
+
+    line-height:1.75;
+}
+
+.explicacao-x p + p{
+
+    margin-top:10px;
+}
+
+.explicacao-x strong{
+
+    color:var(--azul-escuro);
+}
+
+
+/* =========================================
+   CALIBRAÇÃO
+========================================= */
+
+.calibracao-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+    gap:20px;
+
+    margin-bottom:25px;
+}
+
+.ponto-calibracao{
+
+    padding:25px;
+
+    background:white;
+
+    border:2px solid var(--borda);
+
+    box-shadow:
+        4px 4px 0 var(--borda);
+}
+
+.ponto-id{
+
+    display:block;
+
+    margin-bottom:13px;
+
+    color:var(--roxo);
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:6px;
+}
+
+.ponto-calibracao h3{
+
+    margin-bottom:22px;
+
+    color:var(--azul-escuro);
+}
+
+.linha-calibracao{
+
+    display:grid;
+
+    grid-template-columns:
+        minmax(0,1fr)
+        auto
+        minmax(0,1fr);
+
+    align-items:end;
+
+    gap:10px;
+}
+
+.campo-x{
+
+    min-width:0;
+
+    display:flex;
+    flex-direction:column;
+
+    gap:8px;
+}
+
+.input-unidade{
+
+    display:grid;
+
+    grid-template-columns:
+        minmax(0,1fr)
+        auto;
+
+    align-items:center;
+
+    border:2px solid var(--borda);
+
+    background:#f8f8fc;
+}
+
+.input-unidade input{
+
+    width:100%;
+    min-width:0;
+
+    padding:12px;
+
+    border:0;
+
+    background:transparent;
+
+    color:var(--azul-escuro);
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:16px;
+}
+
+.input-unidade input:focus{
+
+    outline:none;
+}
+
+.input-unidade span{
+
+    padding:0 12px;
+
+    color:var(--roxo);
+
+    font-weight:700;
+}
+
+.igual-x{
+
+    padding-bottom:13px;
+
+    color:var(--azul-escuro);
+
+    font-size:20px;
+
+    font-weight:700;
+}
+
+
+/* =========================================
+   RESULTADO ESCALA X
+========================================= */
+
+.escala-x-resultado{
+
+    display:none;
+
+    margin-top:30px;
+
+    padding:27px;
+
+    background:var(--azul-escuro);
+
+    color:white;
+
+    border:3px solid var(--borda);
+
+    box-shadow:
+        5px 5px 0 var(--borda);
+}
+
+.escala-x-resultado.ativa{
+
+    display:block;
+}
+
+.x-status{
+
+    margin-bottom:25px;
+
+    padding-bottom:20px;
+
+    border-bottom:
+        1px solid rgba(255,255,255,.2);
+}
+
+.x-status span,
+.funcao-x span{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    color:#c5bdff;
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:6px;
+}
+
+.x-status strong{
+
+    color:#fff;
+}
+
+.funcao-x{
+
+    margin-top:18px;
+}
+
+.funcao-x strong{
+
+    font-size:clamp(20px,4vw,29px);
+
+    overflow-wrap:anywhere;
+}
+
+.parametros-x{
+
+    margin-top:25px;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+    gap:12px;
+}
+
+.parametros-x div{
+
+    padding:16px;
+
+    background:rgba(255,255,255,.08);
+
+    border:
+        1px solid rgba(255,255,255,.18);
+}
+
+.parametros-x span{
+
+    display:block;
+
+    margin-bottom:7px;
+
+    color:#c5bdff;
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:5px;
+}
+
+.parametros-x strong{
+
+    font-size:18px;
+}
+
+
+/* DEDUÇÃO X */
+
+.deducao-x{
+
+    display:none;
+
+    margin-top:25px;
+
+    padding:25px;
+
+    background:white;
+
+    border:2px solid var(--borda);
+}
+
+.deducao-x.ativa{
+
+    display:block;
+}
+
+.deducao-x h3{
+
+    margin-bottom:20px;
+
+    color:var(--azul-escuro);
+}
+
+.passos-x{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+}
+
+.passo-x{
+
+    display:grid;
+
+    grid-template-columns:
+        45px minmax(0,1fr);
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:17px;
+
+    background:#f4f2ff;
+
+    border:2px solid var(--borda);
+}
+
+.passo-x-numero{
+
+    width:40px;
+    height:40px;
+
+    display:grid;
+    place-items:center;
+
+    background:white;
+
+    color:var(--roxo);
+
+    border:2px solid var(--borda);
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:7px;
+}
+
+.passo-x p{
+
+    color:#525c72;
+
+    line-height:1.65;
+}
+
+
+/* =========================================
+   FÓRMULAS
+========================================= */
+
+.formula-destaque{
+
+    margin-top:25px;
+
+    padding:28px;
+
+    background:#eeecff;
+
+    border-left:
+        6px solid var(--roxo);
+}
+
+.formula-destaque span{
+
+    display:block;
+
+    margin-bottom:15px;
+
+    color:var(--roxo);
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:6px;
+}
+
+.formula-destaque strong{
+
+    color:var(--azul-escuro);
+
+    font-size:clamp(20px,4vw,30px);
+
+    overflow-wrap:anywhere;
+}
+
+.formula-explicacao{
+
+    margin-top:22px;
+
+    padding:24px;
+
+    background:white;
+
+    border:2px solid var(--borda);
+}
+
+.formula-explicacao h3{
+
+    margin-bottom:10px;
+
+    color:var(--azul-escuro);
+}
+
+.formula-explicacao p{
+
+    color:#596078;
+
+    line-height:1.75;
+}
+
+
+/* =========================================
+   REFERÊNCIAS DAS ESCALAS
+========================================= */
+
+.referencias-escalas{
+
+    margin:30px 0;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,minmax(0,1fr));
+
+    gap:15px;
+}
+
+.referencias-escalas article{
+
+    min-height:175px;
+
+    padding:22px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+
+    background:white;
+
+    border:2px solid var(--borda);
+
+    box-shadow:
+        4px 4px 0 var(--borda);
+}
+
+.referencias-escalas span{
+
+    margin-bottom:13px;
+
+    color:var(--roxo);
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:6px;
+}
+
+.referencias-escalas strong{
+
+    margin-bottom:7px;
+
+    color:var(--azul-escuro);
+
+    font-size:18px;
+
+    overflow-wrap:anywhere;
+}
+
+.referencias-escalas p{
+
+    color:#687087;
+}
+
+.referencia-x{
+
+    opacity:.55;
+}
+
+.referencia-x.ativa{
+
+    opacity:1;
+
+    background:#f0edff;
+}
+
+
+/* =========================================
+   DEDUÇÃO NORMAL
+========================================= */
+
+.deducao-formula{
+
+    margin-top:18px;
+
+    padding:25px;
+
+    background:#f6f6fb;
+
+    border:2px solid var(--borda);
+}
+
+.deducao-formula > span{
+
+    color:var(--roxo);
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:6px;
+}
+
+.deducao-formula h3{
+
+    margin:13px 0;
+
+    color:var(--azul-escuro);
+}
+
+.equacao-deducao{
+
+    padding:20px;
+
+    background:white;
+
+    color:var(--azul-escuro);
+
+    border-left:5px solid var(--roxo);
+
+    font-size:22px;
+
+    font-weight:700;
+}
+
+.relacao-fundamental{
+
+    margin-top:25px;
+
+    padding:30px;
+
+    overflow-x:auto;
+
+    background:var(--azul-escuro);
+
+    color:white;
+}
+
+.relacao-fundamental span{
+
+    display:block;
+
+    margin-bottom:17px;
+
+    color:#bdb5ff;
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:6px;
+}
+
+.relacao-fundamental strong{
+
+    font-size:clamp(17px,3vw,25px);
+}
+
+
+/* =========================================
+   MÉTODOS
+========================================= */
+
+.metodos-grid{
+
+    margin-top:25px;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+    gap:20px;
+}
+
+.metodos-grid article{
+
+    min-height:260px;
+
+    padding:27px;
+
+    background:white;
+
+    border:2px solid var(--borda);
+
+    box-shadow:
+        5px 5px 0 var(--borda);
+}
+
+.metodo-numero{
+
+    display:block;
+
+    margin-bottom:15px;
+
+    color:var(--roxo);
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:15px;
+}
+
+.metodos-grid h3{
+
+    margin-bottom:10px;
+
+    color:var(--azul-escuro);
+
+    font-size:21px;
+}
+
+.metodos-grid p{
+
+    color:#5d657b;
+
+    line-height:1.7;
+}
+
+.metodo-calculo{
+
+    margin-top:20px;
+
+    padding:18px;
+
+    overflow-x:auto;
+
+    background:#eeecff;
+
+    color:var(--azul-escuro);
+
+    font-weight:700;
+
+    line-height:1.7;
+}
+
+
+/* =========================================
+   PASSO A PASSO
+========================================= */
+
+.passos-calculo{
+
+    margin-top:25px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:14px;
+}
+
+.passo-calculo{
+
+    padding:22px;
+
+    display:grid;
+
+    grid-template-columns:
+        auto minmax(0,1fr);
+
+    align-items:center;
+
+    gap:20px;
+
+    background:white;
+
+    border:2px solid var(--borda);
+}
+
+.passo-numero{
+
+    width:45px;
+    height:45px;
+
+    display:grid;
+    place-items:center;
+
+    background:#eeecff;
+
+    color:var(--roxo);
+
+    border:2px solid var(--borda);
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:8px;
+}
+
+.passo-calculo strong{
+
+    color:var(--azul-escuro);
+
+    line-height:1.6;
+}
+
+
+/* =========================================
+   COMPARAÇÃO
+========================================= */
+
+.comparacao-grid{
+
+    margin-top:28px;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,minmax(0,1fr));
+
+    gap:16px;
+}
+
+.comparacao-grid article{
+
+    min-height:150px;
+
+    padding:20px;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    background:white;
+
+    border:2px solid var(--borda);
+
+    box-shadow:
+        4px 4px 0 var(--borda);
+}
+
+.comparacao-grid span{
+
+    margin-bottom:12px;
+
+    color:#687087;
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:6px;
+}
+
+.comparacao-grid strong{
+
+    color:var(--roxo);
+
+    font-size:23px;
+
+    text-align:center;
+
+    overflow-wrap:anywhere;
+}
+
+.comparacao-x{
+
+    display:none !important;
+
+    background:#f0edff !important;
+}
+
+.comparacao-x.ativa{
+
+    display:flex !important;
+}
+
+
+/* =========================================
+   REFERÊNCIAS REAIS
+========================================= */
+
+.referencias-grid{
+
+    margin-top:25px;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,minmax(0,1fr));
+
+    gap:15px;
+}
+
+.referencia-btn{
+
+    min-height:190px;
+
+    padding:20px;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:flex-start;
+
+    background:white;
+
+    color:var(--texto);
+
+    border:2px solid var(--borda);
+
+    box-shadow:
+        4px 4px 0 var(--borda);
+
+    cursor:pointer;
+
+    text-align:left;
+}
+
+.referencia-btn:hover{
+
+    transform:translateY(-4px);
+
+    background:#f2efff;
+}
+
+.referencia-codigo{
+
+    margin-bottom:18px;
+
+    color:var(--roxo);
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:6px;
+}
+
+.referencia-btn strong{
+
+    color:var(--azul-escuro);
+}
+
+.referencia-btn p{
+
+    margin:7px 0;
+
+    color:var(--roxo);
+
+    font-size:23px;
+
+    font-weight:700;
+}
+
+.referencia-btn small{
+
+    color:#72798d;
+}
+
+
+/* =========================================
+   TREINO
+========================================= */
+
+.treino-topo{
+
+    display:flex;
+
+    justify-content:space-between;
+    align-items:flex-start;
+
+    gap:25px;
+}
+
+.treino-progresso{
+
+    min-width:170px;
+
+    padding:18px;
+
+    background:#eeecff;
+
+    border:2px solid var(--borda);
+}
+
+.treino-progresso span{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:#687087;
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:5px;
+}
+
+.treino-progresso strong{
+
+    color:var(--roxo);
+
+    font-size:22px;
+}
+
+.treino-card{
+
+    margin-top:30px;
+
+    padding:30px;
+
+    background:white;
+
+    border:2px solid var(--borda);
+
+    box-shadow:
+        5px 5px 0 var(--borda);
+}
+
+.treino-direcao{
+
+    display:inline-block;
+
+    margin-bottom:20px;
+
+    padding:8px 10px;
+
+    background:#eeecff;
+
+    color:var(--roxo);
+
+    border:2px solid var(--borda);
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:6px;
+}
+
+.treino-card h3{
+
+    margin-bottom:22px;
+
+    color:var(--azul-escuro);
+
+    font-size:21px;
+}
+
+.treino-resposta{
+
+    max-width:420px;
+
+    margin-bottom:20px;
+
+    display:grid;
+
+    grid-template-columns:
+        minmax(0,1fr) auto;
+
+    align-items:center;
+
+    gap:10px;
+}
+
+.treino-resposta input{
+
+    min-width:0;
+    min-height:52px;
+
+    padding:12px;
+
+    border:2px solid var(--borda);
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:16px;
+}
+
+.treino-resposta span{
+
+    min-width:65px;
+
+    color:var(--azul-escuro);
+
+    font-weight:700;
+}
+
+.feedback-treino{
+
+    min-height:30px;
+
+    margin-top:18px;
+
+    color:#596078;
+
+    font-weight:600;
+}
+
+.proximo-desafio{
+
+    margin-top:10px;
+
+    padding:10px 0;
+
+    background:none;
+
+    color:var(--roxo);
+
+    border:none;
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:6px;
+
+    cursor:pointer;
+}
+
+.direcoes-conversao{
+
+    margin-top:25px;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,minmax(0,1fr));
+
+    gap:12px;
+}
+
+.direcao-card{
+
+    padding:18px;
+
+    background:#f5f5fa;
+
+    border:2px solid var(--borda);
+}
+
+.direcao-card span{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:#687087;
+
+    font-family:'Press Start 2P',monospace;
+
+    font-size:5px;
+}
+
+.direcao-card strong{
+
+    color:var(--azul-escuro);
+
+    font-size:12px;
+}
+
+.direcao-card.concluida{
+
+    background:#e1f5eb;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media(max-width:1000px){
+
+    .referencias-escalas,
+    .comparacao-grid{
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+    }
+
+}
+
+
+@media(max-width:900px){
+
+    .conversor-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .calibracao-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .referencias-grid{
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+    }
+
+    .direcoes-conversao{
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+    }
+
+}
+
+
+/* =========================================
+   CELULAR
+========================================= */
+
+@media(max-width:600px){
+
+    .conversor-hero{
+
+        min-height:auto;
+
+        padding:35px 20px;
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+    }
+
+    .conversor-hero h1{
+
+        font-size:38px;
+
+        letter-spacing:-2px;
+    }
+
+    .icone-conversor{
+
+        margin:auto;
+
+        transform:scale(.85);
+    }
+
+    .conversor-principal,
+    .formula-area,
+    .origem-formulas,
+    .metodos-conversao,
+    .passo-area,
+    .comparador-area,
+    .referencias-cotidiano,
+    .treino-conversao,
+    .criador-escala{
+
+        padding:27px 17px;
+    }
+
+    .criador-intro{
+
+        flex-direction:column;
+    }
+
+    .badge-x{
+
+        width:75px;
+        height:75px;
+
+        font-size:16px;
+    }
+
+    .linha-calibracao{
+
+        grid-template-columns:1fr;
+    }
+
+    .igual-x{
+
+        padding:0;
+
+        text-align:center;
+    }
+
+    .resultado-equacao{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        font-size:19px;
+    }
+
+    .resultado-equacao strong{
+
+        font-size:27px;
+    }
+
+    .parametros-x{
+
+        grid-template-columns:1fr;
+    }
+
+    .passo-x{
+
+        grid-template-columns:1fr;
+    }
+
+    .metodos-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .passo-calculo{
+
+        grid-template-columns:1fr;
+    }
+
+    .referencias-escalas,
+    .comparacao-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .referencias-grid{
+
+        grid-template-columns:
+            1fr 1fr;
+    }
+
+    .treino-topo{
+
+        flex-direction:column;
+    }
+
+    .treino-progresso{
+
+        width:100%;
+    }
+
+    .direcoes-conversao{
+
+        grid-template-columns:1fr;
+    }
+
+}
+
+
+@media(max-width:380px){
+
+    .referencias-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .treino-resposta{
+
+        grid-template-columns:1fr;
+    }
+
+}

@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Login | TermoLab OS</title>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Press+Start+2P&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/login.css">
+
+</head>
+
+
+<body>
+
+
+    <main class="login-sistema">
+
+
+        <section class="janela login-janela">
+
+
+            <!-- =====================================
+                 BARRA
+            ====================================== -->
+
+            <div class="barra-janela">
+
+                <span>
+                    USER_LOGIN.EXE
+                </span>
+
+
+                <div
+                    class="login-controls"
+                    aria-hidden="true"
+                >
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =====================================
+                 CONTEÚDO
+            ====================================== -->
+
+            <div class="login-conteudo">
+
+
+                <!-- =====================================
+                     FORMULÁRIO
+                ====================================== -->
+
+                <div class="login-texto">
+
+
+                    <p class="mensagem-sistema">
+                        CREATE STUDENT_
+                    </p>
+
+
+                    <h1>
+
+                        Bem-vindo ao
+
+                        <span>
+                            TermoLab OS
+                        </span>
+
+                    </h1>
+
+
+                    <p class="descricao-login">
+
+                        Crie seu perfil para salvar
+                        XP, progresso e personalização
+                        neste dispositivo.
+
+                    </p>
+
+
+
+                    <!-- NOME -->
+
+                    <div class="campo-login">
+
+                        <label for="nomeAluno">
+                            NOME DO ALUNO
+                        </label>
+
+
+                        <input
+                            id="nomeAluno"
+                            type="text"
+                            maxlength="25"
+                            autocomplete="off"
+                            placeholder="Digite seu nome"
+                        >
+
+                    </div>
+
+
+
+                    <div class="linha-divisoria"></div>
+
+
+
+                    <!-- =====================================
+                         PERSONALIZAÇÃO
+                    ====================================== -->
+
+                    <div class="titulo-personalizacao">
+
+                        <p class="mensagem-sistema">
+                            CHARACTER CUSTOMIZATION_
+                        </p>
+
+
+                        <h2>
+                            Personalize seu personagem
+                        </h2>
+
+                    </div>
+
+
+
+                    <div class="personalizacao">
+
+
+                        <!-- =====================================
+                             TOM DE PELE
+                        ====================================== -->
+
+                        <div class="grupo-personalizacao">
+
+
+                            <span class="label-personalizacao">
+
+                                TOM DE PELE
+
+                            </span>
+
+
+                            <div class="opcoes-pele">
+
+
+                                <button
+                                    type="button"
+                                    class="pele-personagem"
+                                    data-pele="#f4dbc9"
+                                    style="--pele:#f4dbc9"
+                                    aria-label="Tom de pele 1"
+                                ></button>
+
+
+                                <button
+                                    type="button"
+                                    class="pele-personagem ativa"
+                                    data-pele="#e7bd9c"
+                                    style="--pele:#e7bd9c"
+                                    aria-label="Tom de pele 2"
+                                ></button>
+
+
+                                <button
+                                    type="button"
+                                    class="pele-personagem"
+                                    data-pele="#c98e68"
+                                    style="--pele:#c98e68"
+                                    aria-label="Tom de pele 3"
+                                ></button>
+
+
+                                <button
+                                    type="button"
+                                    class="pele-personagem"
+                                    data-pele="#966247"
+                                    style="--pele:#966247"
+                                    aria-label="Tom de pele 4"
+                                ></button>
+
+
+                                <button
+                                    type="button"
+                                    class="pele-personagem"
+                                    data-pele="#653f32"
+                                    style="--pele:#653f32"
+                                    aria-label="Tom de pele 5"
+                                ></button>
+
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- =====================================
+                             COR DO PERSONAGEM
+                        ====================================== -->
+
+                        <div class="grupo-personalizacao">
+
+
+                            <span class="label-personalizacao">
+
+                                COR DO PERSONAGEM
+
+                            </span>
+
+
+                            <p class="ajuda-personalizacao">
+
+                                Essa cor será usada no cabelo
+                                e na roupa do personagem.
+
+                            </p>
+
+
+                            <div class="opcoes-cor">
+
+
+                                <button
+                                    type="button"
+                                    class="cor-personagem ativa"
+                                    data-cor="#6c55ff"
+                                    style="--cor:#6c55ff"
+                                    aria-label="Roxo"
+                                ></button>
+
+
+                                <button
+                                    type="button"
+                                    class="cor-personagem"
+                                    data-cor="#65bfff"
+                                    style="--cor:#65bfff"
+                                    aria-label="Azul"
+                                ></button>
+
+
+                                <button
+                                    type="button"
+                                    class="cor-personagem"
+                                    data-cor="#d35cff"
+                                    style="--cor:#d35cff"
+                                    aria-label="Lilás"
+                                ></button>
+
+
+                                <button
+                                    type="button"
+                                    class="cor-personagem"
+                                    data-cor="#ff6c9d"
+                                    style="--cor:#ff6c9d"
+                                    aria-label="Rosa"
+                                ></button>
+
+
+                                <button
+                                    type="button"
+                                    class="cor-personagem"
+                                    data-cor="#58c7a5"
+                                    style="--cor:#58c7a5"
+                                    aria-label="Verde"
+                                ></button>
+
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- =====================================
+                             CABELO
+                        ====================================== -->
+
+                        <div class="grupo-personalizacao">
+
+
+                            <span class="label-personalizacao">
+
+                                CABELO
+
+                            </span>
+
+
+                            <div class="opcoes-cabelo">
+
+
+                                <button
+                                    type="button"
+                                    class="cabelo-btn ativo"
+                                    data-cabelo="curto"
+                                >
+
+                                    CURTO
+
+                                </button>
+
+
+                                <button
+                                    type="button"
+                                    class="cabelo-btn"
+                                    data-cabelo="medio"
+                                >
+
+                                    MÉDIO
+
+                                </button>
+
+
+                                <button
+                                    type="button"
+                                    class="cabelo-btn"
+                                    data-cabelo="longo"
+                                >
+
+                                    LONGO
+
+                                </button>
+
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- =====================================
+                         ENTRAR
+                    ====================================== -->
+
+                    <button
+                        type="button"
+                        id="entrarTermolab"
+                        class="botao-retro botao-login"
+                    >
+
+                        CRIAR PERFIL
+
+                    </button>
+
+
+                    <p
+                        id="erroLogin"
+                        class="erro-login"
+                    ></p>
+
+
+                </div>
+
+
+
+                <!-- =====================================
+                     PREVIEW
+                ====================================== -->
+
+                <div class="preview-area">
+
+
+                    <div class="preview-personagem">
+
+
+                        <span class="preview-label">
+
+                            PLAYER PREVIEW
+
+                        </span>
+
+
+
+                        <div
+                            class="personagem"
+                            id="personagemPreview"
+                        >
+
+
+                            <!--
+                                CABELO DE TRÁS
+
+                                Fica atrás do rosto.
+                                É o que aumenta quando
+                                escolhemos cabelo médio
+                                ou longo.
+                            -->
+
+                            <div
+                                id="cabeloTras"
+                                class="
+                                    cabelo-tras
+                                    cabelo-tras-curto
+                                "
+                            ></div>
+
+
+
+                            <!-- CORPO -->
+
+                            <div class="personagem-corpo">
+
+
+                                <div class="detalhe-roupa">
+
+                                    <span></span>
+                                    <span></span>
+
+                                </div>
+
+
+                            </div>
+
+
+
+                            <!-- PESCOÇO -->
+
+                            <div
+                                class="personagem-pescoco"
+                            ></div>
+
+
+
+                            <!-- CABEÇA -->
+
+                            <div
+                                class="personagem-cabeca"
+                            >
+
+
+                                <span
+                                    class="olho olho-1"
+                                ></span>
+
+
+                                <span
+                                    class="olho olho-2"
+                                ></span>
+
+
+                                <span
+                                    class="boca"
+                                ></span>
+
+
+                            </div>
+
+
+
+                            <!--
+                                FRANJA
+
+                                Só esta parte fica
+                                na frente do rosto.
+                            -->
+
+                            <div
+                                id="cabeloFrente"
+                                class="
+                                    cabelo-frente
+                                    cabelo-frente-curto
+                                "
+                            ></div>
+
+
+                        </div>
+
+
+
+                        <strong id="nomePreview">
+
+                            PLAYER_01
+
+                        </strong>
+
+
+                        <span class="preview-status">
+
+                            NEW USER
+
+                        </span>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <script src="js/login.js"></script>
+
+
+</body>
+
+</html>

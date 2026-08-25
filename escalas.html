@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Conversor | TermoLab OS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Press+Start+2P&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/escalas.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<main class="sistema">
+
+    <!-- =====================================
+         HERO
+    ====================================== -->
+
+    <section class="janela">
+
+        <div class="barra-janela">
+
+            <span>
+                SCALE_CONVERTER.EXE
+            </span>
+
+            <a href="index.html" class="voltar">
+                ← HOME
+            </a>
+
+        </div>
+
+        <div class="conversor-hero">
+
+            <div>
+
+                <p class="mensagem-sistema">
+                    THERMOMETRIC SCALE SYSTEM_
+                </p>
+
+                <h1>
+                    Conversor de
+                    <span>Escalas</span>
+                </h1>
+
+                <p>
+                    Converta temperaturas entre Celsius,
+                    Fahrenheit e Kelvin, descubra de onde
+                    vêm as equações e construa sua própria
+                    escala termométrica X.
+                </p>
+
+            </div>
+
+            <div class="icone-conversor" aria-hidden="true">
+
+                <span class="escala-c">C</span>
+                <span class="seta-conversor">↔</span>
+                <span class="escala-x">X</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         CONVERSOR NORMAL
+    ====================================== -->
+
+    <section class="janela">
+
+        <div class="barra-janela">
+            <span>CONVERSION_TERMINAL</span>
+        </div>
+
+        <div class="conversor-principal">
+
+            <div class="conversor-cabecalho">
+
+                <p class="mensagem-sistema">
+                    INPUT TEMPERATURE_
+                </p>
+
+                <h2>
+                    Escolha as escalas
+                </h2>
+
+                <p>
+                    Selecione a escala de origem,
+                    a escala de destino e informe
+                    uma temperatura.
+                </p>
+
+            </div>
+
+            <div class="conversor-grid">
+
+                <div class="campo-conversor">
+
+                    <label for="escalaOrigem">
+                        DE
+                    </label>
+
+                    <select id="escalaOrigem">
+
+                        <option value="C">
+                            Celsius — °C
+                        </option>
+
+                        <option value="F">
+                            Fahrenheit — °F
+                        </option>
+
+                        <option value="K">
+                            Kelvin — K
+                        </option>
+
+                        <option
+                            value="X"
+                            id="opcaoOrigemX"
+                            disabled
+                        >
+                            Escala X — crie abaixo
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="campo-conversor campo-valor">
+
+                    <label for="valorTemperatura">
+                        TEMPERATURA
+                    </label>
+
+                    <input
+                        id="valorTemperatura"
+                        type="number"
+                        step="any"
+                        value="25"
+                        inputmode="decimal"
+                    >
+
+                </div>
+
+                <div class="campo-conversor">
+
+                    <label for="escalaDestino">
+                        PARA
+                    </label>
+
+                    <select id="escalaDestino">
+
+                        <option value="F">
+                            Fahrenheit — °F
+                        </option>
+
+                        <option value="C">
+                            Celsius — °C
+                        </option>
+
+                        <option value="K">
+                            Kelvin — K
+                        </option>
+
+                        <option
+                            value="X"
+                            id="opcaoDestinoX"
+                            disabled
+                        >
+                            Escala X — crie abaixo
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <button
+                type="button"
+                class="botao-retro botao-converter"
+                id="converterTemperatura"
+            >
+                CONVERTER
+            </button>
+
+            <div
+                class="resultado-conversao"
+                id="resultadoConversao"
+            >
+
+                <span class="resultado-label">
+                    RESULT_
+                </span>
+
+                <div class="resultado-equacao">
+
+                    <span id="resultadoOrigem">
+                        25 °C
+                    </span>
+
+                    <span>=</span>
+
+                    <strong id="resultadoDestino">
+                        77 °F
+                    </strong>
+
+                </div>
+
+            </div>
+
+            <p
+                class="erro-conversao"
+                id="erroConversao"
+            ></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         CRIADOR DA ESCALA X
+    ====================================== -->
+
+    <section class="janela">
+
+        <div class="barra-janela">
+            <span>CUSTOM_SCALE_CREATOR.EXE</span>
+        </div>
+
+        <div class="criador-escala">
+
+            <div class="criador-intro">
+
+                <div>
+
+                    <p class="mensagem-sistema">
+                        CREATE THERMOMETRIC SCALE_
+                    </p>
+
+                    <h2>
+                        Crie sua própria escala X
+                    </h2>
+
+                    <p>
+                        Uma escala termométrica pode ser
+                        construída relacionando dois estados
+                        térmicos conhecidos a dois valores
+                        escolhidos para a nova escala.
+                    </p>
+
+                </div>
+
+                <div class="badge-x">
+                    °X
+                </div>
+
+            </div>
+
+
+            <div class="explicacao-x">
+
+                <span>COMO FUNCIONA?</span>
+
+                <p>
+                    Escolha dois pontos de calibração.
+                    Para cada ponto, informe a temperatura
+                    correspondente em Celsius e qual valor
+                    você deseja atribuir a ela na escala X.
+                </p>
+
+                <p>
+                    O TermoLab encontrará a função
+                    <strong>X = aC + b</strong>
+                    que relaciona Celsius à sua escala.
+                </p>
+
+            </div>
+
+
+            <!-- PONTOS DE CALIBRAÇÃO -->
+
+            <div class="calibracao-grid">
+
+                <article class="ponto-calibracao">
+
+                    <span class="ponto-id">
+                        PONTO A
+                    </span>
+
+                    <h3>
+                        Primeira referência
+                    </h3>
+
+                    <div class="linha-calibracao">
+
+                        <div class="campo-x">
+
+                            <label for="celsiusA">
+                                CELSIUS
+                            </label>
+
+                            <div class="input-unidade">
+
+                                <input
+                                    id="celsiusA"
+                                    type="number"
+                                    value="0"
+                                    step="any"
+                                    inputmode="decimal"
+                                >
+
+                                <span>°C</span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="igual-x">
+                            =
+                        </div>
+
+                        <div class="campo-x">
+
+                            <label for="valorXA">
+                                ESCALA X
+                            </label>
+
+                            <div class="input-unidade">
+
+                                <input
+                                    id="valorXA"
+                                    type="number"
+                                    value="0"
+                                    step="any"
+                                    inputmode="decimal"
+                                >
+
+                                <span>°X</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="ponto-calibracao">
+
+                    <span class="ponto-id">
+                        PONTO B
+                    </span>
+
+                    <h3>
+                        Segunda referência
+                    </h3>
+
+                    <div class="linha-calibracao">
+
+                        <div class="campo-x">
+
+                            <label for="celsiusB">
+                                CELSIUS
+                            </label>
+
+                            <div class="input-unidade">
+
+                                <input
+                                    id="celsiusB"
+                                    type="number"
+                                    value="100"
+                                    step="any"
+                                    inputmode="decimal"
+                                >
+
+                                <span>°C</span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="igual-x">
+                            =
+                        </div>
+
+                        <div class="campo-x">
+
+                            <label for="valorXB">
+                                ESCALA X
+                            </label>
+
+                            <div class="input-unidade">
+
+                                <input
+                                    id="valorXB"
+                                    type="number"
+                                    value="100"
+                                    step="any"
+                                    inputmode="decimal"
+                                >
+
+                                <span>°X</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="botao-retro"
+                id="criarEscalaX"
+            >
+                CRIAR ESCALA X
+            </button>
+
+
+            <p
+                class="erro-x"
+                id="erroX"
+            ></p>
+
+
+            <!-- RESULTADO DA CRIAÇÃO -->
+
+            <div
+                class="escala-x-resultado"
+                id="escalaXResultado"
+            >
+
+                <div class="x-status">
+
+                    <span>
+                        CUSTOM SCALE STATUS_
+                    </span>
+
+                    <strong>
+                        ESCALA X ATIVA
+                    </strong>
+
+                </div>
+
+
+                <div class="funcao-x">
+
+                    <span>
+                        FUNÇÃO TERMOMÉTRICA
+                    </span>
+
+                    <strong id="funcaoX">
+                        X = C
+                    </strong>
+
+                </div>
+
+
+                <div class="funcao-x">
+
+                    <span>
+                        FUNÇÃO INVERSA
+                    </span>
+
+                    <strong id="funcaoXInversa">
+                        C = X
+                    </strong>
+
+                </div>
+
+
+                <div class="parametros-x">
+
+                    <div>
+                        <span>COEFICIENTE a</span>
+                        <strong id="coeficienteA">1</strong>
+                    </div>
+
+                    <div>
+                        <span>COEFICIENTE b</span>
+                        <strong id="coeficienteB">0</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- DEDUÇÃO -->
+
+            <div
+                class="deducao-x"
+                id="deducaoX"
+            >
+
+                <p class="mensagem-sistema">
+                    CUSTOM SCALE CALCULATION_
+                </p>
+
+                <h3>
+                    Como a função foi encontrada?
+                </h3>
+
+                <div
+                    class="passos-x"
+                    id="passosX"
+                ></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         FÓRMULA UTILIZADA
+    ====================================== -->
+
+    <section class="janela">
+
+        <div class="barra-janela">
+            <span>FORMULA_ANALYSIS.TXT</span>
+        </div>
+
+        <div class="formula-area">
+
+            <p class="mensagem-sistema">
+                ACTIVE FORMULA_
+            </p>
+
+            <h2>
+                Fórmula utilizada
+            </h2>
+
+            <div class="formula-destaque">
+
+                <span id="formulaNome">
+                    CELSIUS → FAHRENHEIT
+                </span>
+
+                <strong id="formulaAtual">
+                    F = (9C / 5) + 32
+                </strong>
+
+            </div>
+
+            <div class="formula-explicacao">
+
+                <h3>
+                    Por que essa equação existe?
+                </h3>
+
+                <p id="explicacaoFormula"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         ORIGEM DAS FÓRMULAS
+    ====================================== -->
+
+    <section class="janela">
+
+        <div class="barra-janela">
+            <span>FORMULA_ORIGIN.TXT</span>
+        </div>
+
+        <div class="origem-formulas">
+
+            <p class="mensagem-sistema">
+                MATHEMATICAL ORIGIN_
+            </p>
+
+            <h2>
+                De onde vêm as fórmulas?
+            </h2>
+
+            <p class="origem-introducao">
+                As fórmulas resumidas surgem da comparação
+                entre os intervalos e os pontos de referência
+                de cada escala.
+            </p>
+
+            <div class="referencias-escalas">
+
+                <article>
+                    <span>CELSIUS</span>
+                    <strong>0 → 100</strong>
+                    <p>100 divisões</p>
+                </article>
+
+                <article>
+                    <span>FAHRENHEIT</span>
+                    <strong>32 → 212</strong>
+                    <p>180 divisões</p>
+                </article>
+
+                <article>
+                    <span>KELVIN</span>
+                    <strong>273,15 → 373,15</strong>
+                    <p>100 kelvins</p>
+                </article>
+
+                <article
+                    class="referencia-x"
+                    id="referenciaX"
+                >
+                    <span>ESCALA X</span>
+                    <strong id="intervaloX">--</strong>
+                    <p id="divisoesX">
+                        crie sua escala
+                    </p>
+                </article>
+
+            </div>
+
+            <div class="deducao-formula">
+
+                <span>PASSO 01</span>
+
+                <h3>
+                    Compare os intervalos
+                </h3>
+
+                <div class="equacao-deducao">
+                    100 / 180
+                </div>
+
+            </div>
+
+            <div class="deducao-formula">
+
+                <span>PASSO 02</span>
+
+                <h3>
+                    Simplifique
+                </h3>
+
+                <div class="equacao-deducao">
+                    100 / 180 = 5 / 9
+                </div>
+
+            </div>
+
+            <div class="deducao-formula">
+
+                <span>PASSO 03</span>
+
+                <h3>
+                    Considere as origens
+                </h3>
+
+                <div class="equacao-deducao">
+                    0 °C = 32 °F
+                </div>
+
+            </div>
+
+            <div class="relacao-fundamental">
+
+                <span>RELAÇÃO FUNDAMENTAL</span>
+
+                <strong>
+                    C / 5 =
+                    (F - 32) / 9 =
+                    (K - 273,15) / 5
+                </strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         MÉTODOS
+    ====================================== -->
+
+    <section class="janela">
+
+        <div class="barra-janela">
+            <span>COMPLETE_METHOD.TXT</span>
+        </div>
+
+        <div class="metodos-conversao">
+
+            <p class="mensagem-sistema">
+                SOLUTION METHODS_
+            </p>
+
+            <h2>
+                Duas formas de resolver
+            </h2>
+
+            <div class="metodos-grid">
+
+                <article>
+
+                    <span class="metodo-numero">01</span>
+
+                    <h3>Método completo</h3>
+
+                    <p>
+                        Utiliza a relação proporcional
+                        entre as escalas.
+                    </p>
+
+                    <div
+                        class="metodo-calculo"
+                        id="metodoCompleto"
+                    ></div>
+
+                </article>
+
+                <article>
+
+                    <span class="metodo-numero">02</span>
+
+                    <h3>Fórmula resumida</h3>
+
+                    <p>
+                        A incógnita já aparece isolada,
+                        permitindo a conversão direta.
+                    </p>
+
+                    <div
+                        class="metodo-calculo"
+                        id="metodoResumido"
+                    ></div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         PASSO A PASSO
+    ====================================== -->
+
+    <section class="janela">
+
+        <div class="barra-janela">
+            <span>STEP_BY_STEP.DAT</span>
+        </div>
+
+        <div class="passo-area">
+
+            <p class="mensagem-sistema">
+                CALCULATION_
+            </p>
+
+            <h2>
+                Resolução passo a passo
+            </h2>
+
+            <div
+                class="passos-calculo"
+                id="passosCalculo"
+            ></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         COMPARAÇÃO
+    ====================================== -->
+
+    <section class="janela">
+
+        <div class="barra-janela">
+            <span>SCALE_COMPARISON.EXE</span>
+        </div>
+
+        <div class="comparador-area">
+
+            <p class="mensagem-sistema">
+                SAME THERMAL STATE_
+            </p>
+
+            <h2>
+                Compare o mesmo estado térmico
+            </h2>
+
+            <p>
+                O valor numérico muda, mas a temperatura
+                física representada continua sendo a mesma.
+            </p>
+
+            <div
+                class="comparacao-grid"
+                id="comparacaoGrid"
+            >
+
+                <article>
+                    <span>CELSIUS</span>
+                    <strong id="comparacaoC">25 °C</strong>
+                </article>
+
+                <article>
+                    <span>FAHRENHEIT</span>
+                    <strong id="comparacaoF">77 °F</strong>
+                </article>
+
+                <article>
+                    <span>KELVIN</span>
+                    <strong id="comparacaoK">298,15 K</strong>
+                </article>
+
+                <article
+                    class="comparacao-x"
+                    id="comparacaoXCard"
+                >
+                    <span>ESCALA X</span>
+                    <strong id="comparacaoX">--</strong>
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         REFERÊNCIAS REAIS
+    ====================================== -->
+
+    <section class="janela">
+
+        <div class="barra-janela">
+            <span>REAL_WORLD_REFERENCE.DAT</span>
+        </div>
+
+        <div class="referencias-cotidiano">
+
+            <p class="mensagem-sistema">
+                TEMPERATURE DATABASE_
+            </p>
+
+            <h2>
+                Referências do cotidiano
+            </h2>
+
+            <div class="referencias-grid">
+
+                <button
+                    type="button"
+                    class="referencia-btn"
+                    data-temp="0"
+                >
+                    <span class="referencia-codigo">
+                        REF.01
+                    </span>
+
+                    <strong>GELO</strong>
+                    <p>0 °C</p>
+
+                    <small>
+                        referência de fusão
+                    </small>
+                </button>
+
+                <button
+                    type="button"
+                    class="referencia-btn"
+                    data-temp="25"
+                >
+                    <span class="referencia-codigo">
+                        REF.02
+                    </span>
+
+                    <strong>AMBIENTE</strong>
+                    <p>25 °C</p>
+
+                    <small>
+                        referência aproximada
+                    </small>
+                </button>
+
+                <button
+                    type="button"
+                    class="referencia-btn"
+                    data-temp="36.5"
+                >
+                    <span class="referencia-codigo">
+                        REF.03
+                    </span>
+
+                    <strong>CORPO HUMANO</strong>
+                    <p>36,5 °C</p>
+
+                    <small>
+                        referência didática
+                    </small>
+                </button>
+
+                <button
+                    type="button"
+                    class="referencia-btn"
+                    data-temp="100"
+                >
+                    <span class="referencia-codigo">
+                        REF.04
+                    </span>
+
+                    <strong>EBULIÇÃO</strong>
+                    <p>100 °C</p>
+
+                    <small>
+                        sob pressão padrão
+                    </small>
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         MINI TREINO
+    ====================================== -->
+
+    <section class="janela">
+
+        <div class="barra-janela">
+            <span>CONVERSION_TRAINING.EXE</span>
+        </div>
+
+        <div class="treino-conversao">
+
+            <div class="treino-topo">
+
+                <div>
+
+                    <p class="mensagem-sistema">
+                        XP CHALLENGE_
+                    </p>
+
+                    <h2>
+                        Mini treino
+                    </h2>
+
+                    <p>
+                        Complete as seis conversões
+                        fundamentais entre Celsius,
+                        Fahrenheit e Kelvin.
+                    </p>
+
+                </div>
+
+                <div class="treino-progresso">
+
+                    <span>CONCLUÍDAS</span>
+
+                    <strong id="treinoProgresso">
+                        0 / 6
+                    </strong>
+
+                </div>
+
+            </div>
+
+            <div class="treino-card">
+
+                <span
+                    class="treino-direcao"
+                    id="treinoDirecao"
+                >
+                    CELSIUS → FAHRENHEIT
+                </span>
+
+                <h3 id="treinoPergunta"></h3>
+
+                <div class="treino-resposta">
+
+                    <input
+                        type="number"
+                        id="treinoResposta"
+                        step="any"
+                        placeholder="Digite sua resposta"
+                        inputmode="decimal"
+                    >
+
+                    <span id="treinoUnidade">
+                        °F
+                    </span>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="botao-retro"
+                    id="verificarTreino"
+                >
+                    VERIFICAR
+                </button>
+
+                <p
+                    class="feedback-treino"
+                    id="feedbackTreino"
+                ></p>
+
+                <button
+                    type="button"
+                    class="proximo-desafio"
+                    id="proximoDesafio"
+                >
+                    NOVO DESAFIO →
+                </button>
+
+            </div>
+
+            <div
+                class="direcoes-conversao"
+                id="direcoesConversao"
+            ></div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="js/session.js"></script>
+<script src="js/escalas.js"></script>
+
+</body>
+</html>
